@@ -1,806 +1,11 @@
 {
- "generated_at": "2026-11-28T21:00:25",
+ "generated_at": "2026-11-29T09:00:28",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
   {
-   "date": "2026-11-28",
-   "is_today": true,
-   "races": [
-    {
-     "race_id": "2026112805050701",
-     "venue": "東京",
-     "race_no": 1,
-     "name": "",
-     "grade": "",
-     "start": "09:50",
-     "course": "ダート1600m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "09:45",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 10,
-       "name": "ブルーサンタ"
-      },
-      {
-       "pos": 2,
-       "umaban": 6,
-       "name": "レジームチェンジ"
-      },
-      {
-       "pos": 3,
-       "umaban": 12,
-       "name": "ギルデッドグロス"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050701",
-     "venue": "京都",
-     "race_no": 1,
-     "name": "",
-     "grade": "",
-     "start": "10:05",
-     "course": "ダート1400m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "10:00",
-     "picks": [
-      {
-       "umaban": 4,
-       "name": "ムーンパッセ",
-       "type": "複勝",
-       "odds": 5.4,
-       "ev": 1.148,
-       "stake": 800,
-       "finish": 3
-      }
-     ],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 15,
-       "name": "ドラゴンジョルノ"
-      },
-      {
-       "pos": 2,
-       "umaban": 12,
-       "name": "センチュリースカイ"
-      },
-      {
-       "pos": 3,
-       "umaban": 4,
-       "name": "ムーンパッセ"
-      }
-     ],
-     "net": 3520,
-     "hit": true
-    },
-    {
-     "race_id": "2026112805050702",
-     "venue": "東京",
-     "race_no": 2,
-     "name": "",
-     "grade": "",
-     "start": "10:25",
-     "course": "ダート1400m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "10:15",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 13,
-       "name": "クロダテ"
-      },
-      {
-       "pos": 2,
-       "umaban": 6,
-       "name": "イントゥーザブルー"
-      },
-      {
-       "pos": 3,
-       "umaban": 12,
-       "name": "コスモツクヨミ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050702",
-     "venue": "京都",
-     "race_no": 2,
-     "name": "",
-     "grade": "",
-     "start": "10:35",
-     "course": "ダート1800m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "10:30",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 8,
-       "name": "ハルカカナタ"
-      },
-      {
-       "pos": 2,
-       "umaban": 3,
-       "name": "サウンドホープ"
-      },
-      {
-       "pos": 3,
-       "umaban": 7,
-       "name": "タイセイブリオン"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050703",
-     "venue": "東京",
-     "race_no": 3,
-     "name": "",
-     "grade": "",
-     "start": "10:50",
-     "course": "芝1800m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "10:45",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 9,
-       "name": "ドナリー"
-      },
-      {
-       "pos": 2,
-       "umaban": 6,
-       "name": "ウイニングレイ"
-      },
-      {
-       "pos": 3,
-       "umaban": 13,
-       "name": "コールセレスト"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050703",
-     "venue": "京都",
-     "race_no": 3,
-     "name": "",
-     "grade": "",
-     "start": "11:05",
-     "course": "芝1600m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "11:00",
-     "picks": [
-      {
-       "umaban": 8,
-       "name": "ボウアンドアロー",
-       "type": "複勝",
-       "odds": 6.1,
-       "ev": 1.161,
-       "stake": 700,
-       "finish": 3
-      }
-     ],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 15,
-       "name": "ブロッサムスピア"
-      },
-      {
-       "pos": 2,
-       "umaban": 4,
-       "name": "ランゲ"
-      },
-      {
-       "pos": 3,
-       "umaban": 8,
-       "name": "ボウアンドアロー"
-      }
-     ],
-     "net": 3570,
-     "hit": true
-    },
-    {
-     "race_id": "2026112805050704",
-     "venue": "東京",
-     "race_no": 4,
-     "name": "",
-     "grade": "",
-     "start": "11:20",
-     "course": "ダート1400m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "11:15",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 3,
-       "name": "レイワブライト"
-      },
-      {
-       "pos": 2,
-       "umaban": 8,
-       "name": "レグルステソーロ"
-      },
-      {
-       "pos": 3,
-       "umaban": 7,
-       "name": "パルジャニア"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050704",
-     "venue": "京都",
-     "race_no": 4,
-     "name": "",
-     "grade": "",
-     "start": "11:35",
-     "course": "障害2910m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "11:30",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 3,
-       "name": "ローズピリオド"
-      },
-      {
-       "pos": 2,
-       "umaban": 1,
-       "name": "ラトラース"
-      },
-      {
-       "pos": 3,
-       "umaban": 4,
-       "name": "アニージョ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050705",
-     "venue": "東京",
-     "race_no": 5,
-     "name": "",
-     "grade": "",
-     "start": "12:10",
-     "course": "芝1400m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "12:05",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 3,
-       "name": "デカントラップ"
-      },
-      {
-       "pos": 2,
-       "umaban": 4,
-       "name": "ハットキャッツアイ"
-      },
-      {
-       "pos": 3,
-       "umaban": 8,
-       "name": "アルテミスデフォレ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050705",
-     "venue": "京都",
-     "race_no": 5,
-     "name": "",
-     "grade": "",
-     "start": "12:25",
-     "course": "芝1600m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "12:20",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 8,
-       "name": "ケンシオン"
-      },
-      {
-       "pos": 2,
-       "umaban": 3,
-       "name": "エイカイコールマン"
-      },
-      {
-       "pos": 3,
-       "umaban": 11,
-       "name": "ビッグスペンダー"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050706",
-     "venue": "東京",
-     "race_no": 6,
-     "name": "",
-     "grade": "",
-     "start": "12:40",
-     "course": "ダート1600m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "12:36",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 8,
-       "name": "サムフィールド"
-      },
-      {
-       "pos": 2,
-       "umaban": 7,
-       "name": "ファインハイト"
-      },
-      {
-       "pos": 3,
-       "umaban": 3,
-       "name": "ナリティス"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050706",
-     "venue": "京都",
-     "race_no": 6,
-     "name": "",
-     "grade": "",
-     "start": "12:55",
-     "course": "ダート1400m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "12:50",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 12,
-       "name": "ヒエラルキー"
-      },
-      {
-       "pos": 2,
-       "umaban": 7,
-       "name": "メイクドラマ"
-      },
-      {
-       "pos": 3,
-       "umaban": 6,
-       "name": "サントクロワ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050707",
-     "venue": "東京",
-     "race_no": 7,
-     "name": "",
-     "grade": "",
-     "start": "13:10",
-     "course": "ダート2100m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "13:05",
-     "picks": [
-      {
-       "umaban": 10,
-       "name": "ペネトレイトゴー",
-       "type": "単勝",
-       "odds": 12.2,
-       "ev": 1.14,
-       "stake": 300,
-       "finish": 7
-      },
-      {
-       "umaban": 10,
-       "name": "ペネトレイトゴー",
-       "type": "複勝",
-       "odds": 3.7,
-       "ev": 1.155,
-       "stake": 1400,
-       "finish": 7
-      }
-     ],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 11,
-       "name": "カットソロ"
-      },
-      {
-       "pos": 2,
-       "umaban": 3,
-       "name": "ガウラディスコ"
-      },
-      {
-       "pos": 3,
-       "umaban": 12,
-       "name": "グランドスウェル"
-      }
-     ],
-     "net": -1700,
-     "hit": false
-    },
-    {
-     "race_id": "2026112808050707",
-     "venue": "京都",
-     "race_no": 7,
-     "name": "",
-     "grade": "",
-     "start": "13:25",
-     "course": "芝1800m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "13:20",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 9,
-       "name": "ペイシャシス"
-      },
-      {
-       "pos": 2,
-       "umaban": 14,
-       "name": "アドマイヤシュラ"
-      },
-      {
-       "pos": 3,
-       "umaban": 3,
-       "name": "スマートティアナ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050708",
-     "venue": "東京",
-     "race_no": 8,
-     "name": "",
-     "grade": "",
-     "start": "13:40",
-     "course": "芝1600m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "13:35",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 2,
-       "name": "ミッキーダムール"
-      },
-      {
-       "pos": 2,
-       "umaban": 15,
-       "name": "フィールドノート"
-      },
-      {
-       "pos": 3,
-       "umaban": 7,
-       "name": "エラルディーク"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050708",
-     "venue": "京都",
-     "race_no": 8,
-     "name": "",
-     "grade": "",
-     "start": "13:55",
-     "course": "ダート1200m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "13:50",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 12,
-       "name": "モンサンゴールデン"
-      },
-      {
-       "pos": 2,
-       "umaban": 3,
-       "name": "オプティモ"
-      },
-      {
-       "pos": 3,
-       "umaban": 6,
-       "name": "フェアリーライズ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050709",
-     "venue": "東京",
-     "race_no": 9,
-     "name": "セレブレイション賞",
-     "grade": "",
-     "start": "14:15",
-     "course": "ダート2100m",
-     "rough": "過去データなし",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "14:10",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 11,
-       "name": "ウィロークリーク"
-      },
-      {
-       "pos": 2,
-       "umaban": 10,
-       "name": "アトモス"
-      },
-      {
-       "pos": 3,
-       "umaban": 14,
-       "name": "インナーパッション"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050709",
-     "venue": "京都",
-     "race_no": 9,
-     "name": "栂尾特別",
-     "grade": "",
-     "start": "14:31",
-     "course": "ダート1800m",
-     "rough": "判断材料が少ない",
-     "rough_past": "1/2",
-     "status": "result",
-     "decided_at": "14:25",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 12,
-       "name": "レッドイステル"
-      },
-      {
-       "pos": 2,
-       "umaban": 1,
-       "name": "ロイスター"
-      },
-      {
-       "pos": 3,
-       "umaban": 13,
-       "name": "ナイトスラッガー"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050710",
-     "venue": "東京",
-     "race_no": 10,
-     "name": "シャングリラステークス",
-     "grade": "",
-     "start": "14:50",
-     "course": "ダート1400m",
-     "rough": "平均的",
-     "rough_past": "2/5",
-     "status": "result",
-     "decided_at": "14:45",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 6,
-       "name": "マジッククッキー"
-      },
-      {
-       "pos": 2,
-       "umaban": 14,
-       "name": "レッドラパルマ"
-      },
-      {
-       "pos": 3,
-       "umaban": 7,
-       "name": "ジャンヌドゥレーヴ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050710",
-     "venue": "京都",
-     "race_no": 10,
-     "name": "東山ステークス",
-     "grade": "",
-     "start": "15:05",
-     "course": "芝1400m",
-     "rough": "判断材料が少ない",
-     "rough_past": "2/2",
-     "status": "result",
-     "decided_at": "15:00",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 11,
-       "name": "セシリエプラージュ"
-      },
-      {
-       "pos": 2,
-       "umaban": 15,
-       "name": "アンダースコア"
-      },
-      {
-       "pos": 3,
-       "umaban": 2,
-       "name": "マッシャーブルム"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050711",
-     "venue": "東京",
-     "race_no": 11,
-     "name": "フランスギャロ賞キャピタルステークス",
-     "grade": "L",
-     "start": "15:25",
-     "course": "芝1600m",
-     "rough": "判断材料が少ない",
-     "rough_past": "0/1",
-     "status": "result",
-     "decided_at": "15:20",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 16,
-       "name": "カヴァレリッツォ"
-      },
-      {
-       "pos": 2,
-       "umaban": 8,
-       "name": "クルゼイロドスル"
-      },
-      {
-       "pos": 3,
-       "umaban": 4,
-       "name": "マジックサンズ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050711",
-     "venue": "京都",
-     "race_no": 11,
-     "name": "ラジオＮＩＫＫＥＩ杯京都２歳ステークス",
-     "grade": "G3",
-     "start": "15:40",
-     "course": "芝2000m",
-     "rough": "平均的",
-     "rough_past": "4/10",
-     "status": "result",
-     "decided_at": "15:35",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 6,
-       "name": "ゴールデンプロミス"
-      },
-      {
-       "pos": 2,
-       "umaban": 8,
-       "name": "ノヴァヴェローチェ"
-      },
-      {
-       "pos": 3,
-       "umaban": 3,
-       "name": "ショウナンバトレニ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112805050712",
-     "venue": "東京",
-     "race_no": 12,
-     "name": "",
-     "grade": "",
-     "start": "16:00",
-     "course": "芝2400m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "15:55",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 10,
-       "name": "エーデルゼーレ"
-      },
-      {
-       "pos": 2,
-       "umaban": 8,
-       "name": "ヴォートセレスト"
-      },
-      {
-       "pos": 3,
-       "umaban": 16,
-       "name": "ジワタネホ"
-      }
-     ]
-    },
-    {
-     "race_id": "2026112808050712",
-     "venue": "京都",
-     "race_no": 12,
-     "name": "",
-     "grade": "",
-     "start": "16:15",
-     "course": "芝1200m",
-     "rough": "",
-     "rough_past": "",
-     "status": "result",
-     "decided_at": "16:10",
-     "picks": [],
-     "result": [
-      {
-       "pos": 1,
-       "umaban": 13,
-       "name": "フロムレイブン"
-      },
-      {
-       "pos": 2,
-       "umaban": 2,
-       "name": "マウンテンバローズ"
-      },
-      {
-       "pos": 3,
-       "umaban": 5,
-       "name": "クイーンズデイ"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "date": "2026-11-29",
-   "is_today": false,
+   "is_today": true,
    "races": [
     {
      "race_id": "2026112905050801",
@@ -813,7 +18,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -853,7 +58,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 1,
@@ -908,7 +113,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 8,
@@ -956,7 +161,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 9,
@@ -1004,7 +209,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1044,7 +249,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1081,7 +286,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1121,7 +326,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 12,
@@ -1169,7 +374,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1209,7 +414,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1249,7 +454,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1289,7 +494,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 1,
@@ -1337,7 +542,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 1,
@@ -1391,7 +596,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 11,
@@ -1439,7 +644,7 @@
      "rough": "堅い",
      "rough_past": "0/9",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1479,7 +684,7 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 4,
@@ -1541,7 +746,7 @@
      "rough": "平均的",
      "rough_past": "2/6",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 8,
@@ -1588,7 +793,7 @@
      "rough": "平均的",
      "rough_past": "3/9",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 3,
@@ -1636,7 +841,7 @@
      "rough": "荒れやすい",
      "rough_past": "3/5",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 8,
@@ -1684,7 +889,7 @@
      "rough": "荒れやすい",
      "rough_past": "4/7",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 2,
@@ -1732,7 +937,7 @@
      "rough": "平均的",
      "rough_past": "3/9",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [
       {
        "umaban": 6,
@@ -1780,7 +985,7 @@
      "rough": "荒れやすい",
      "rough_past": "5/10",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1820,7 +1025,7 @@
      "rough": "堅い",
      "rough_past": "1/10",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
@@ -1860,7 +1065,7 @@
      "rough": "荒れやすい",
      "rough_past": "7/10",
      "status": "provisional",
-     "odds_at": "21:00",
+     "odds_at": "09:00",
      "picks": [],
      "top": [
       {
