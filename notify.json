@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:35:27",
+ "generated_at": "2026-11-29T15:40:31",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -716,7 +716,7 @@
      "course": "ダート1400m",
      "rough": "荒れやすい",
      "rough_past": "5/10",
-     "status": "decided",
+     "status": "result",
      "decided_at": "15:10",
      "picks": [
       {
@@ -726,9 +726,28 @@
        "odds": 15.7,
        "ev": 1.135,
        "stake": 200,
-       "finish": null
+       "finish": 6
       }
-     ]
+     ],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 10,
+       "name": "ルークススペイ"
+      },
+      {
+       "pos": 2,
+       "umaban": 9,
+       "name": "シゲルショウグン"
+      },
+      {
+       "pos": 3,
+       "umaban": 11,
+       "name": "ニシキギミッチー"
+      }
+     ],
+     "net": -200,
+     "hit": false
     },
     {
      "race_id": "2026112905050812",
