@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:51:01",
+ "generated_at": "2026-11-29T10:51:04",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -153,7 +153,7 @@
      "course": "ダート1400m",
      "rough": "",
      "rough_past": "",
-     "status": "decided",
+     "status": "result",
      "decided_at": "10:20",
      "picks": [
       {
@@ -163,9 +163,28 @@
        "odds": 7.1,
        "ev": 1.102,
        "stake": 400,
-       "finish": null
+       "finish": 2
       }
-     ]
+     ],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 8,
+       "name": "コナパームス"
+      },
+      {
+       "pos": 2,
+       "umaban": 3,
+       "name": "ナムラアラバイ"
+      },
+      {
+       "pos": 3,
+       "umaban": 7,
+       "name": "ドッグズノーズ"
+      }
+     ],
+     "net": -400,
+     "hit": false
     },
     {
      "race_id": "2026112908050803",
