@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:05:01",
+ "generated_at": "2026-11-29T15:10:10",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -607,7 +607,7 @@
      "race_no": 10,
      "name": "アプローズ賞",
      "grade": "",
-     "start": "14:25",
+     "start": "14:30",
      "course": "ダート1400m",
      "rough": "荒れやすい",
      "rough_past": "3/5",
@@ -650,7 +650,7 @@
      "race_no": 10,
      "name": "花園ステークス",
      "grade": "",
-     "start": "14:40",
+     "start": "14:41",
      "course": "ダート1800m",
      "rough": "荒れやすい",
      "rough_past": "4/7",
@@ -699,33 +699,17 @@
      "course": "ダート1400m",
      "rough": "荒れやすい",
      "rough_past": "5/10",
-     "status": "provisional",
-     "odds_at": "14:45",
-     "picks": [],
-     "top": [
+     "status": "decided",
+     "decided_at": "15:10",
+     "picks": [
       {
-       "mark": "◎",
-       "umaban": 11,
-       "name": "ニシキギミッチー",
-       "ai_win": 24,
-       "odds": 4.3,
-       "buy_line_win": "4.5〜4.9倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 10,
-       "name": "ルークススペイ",
-       "ai_win": 17,
-       "odds": 4.2,
-       "buy_line_win": "6.4〜7.0倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 3,
-       "name": "ノーブルロジャー",
-       "ai_win": 12,
-       "odds": 5.6,
-       "buy_line_win": "9.1〜9.9倍"
+       "umaban": 2,
+       "name": "ヒルノドゴール",
+       "type": "単勝",
+       "odds": 15.7,
+       "ev": 1.135,
+       "stake": 200,
+       "finish": null
       }
      ]
     },
@@ -740,7 +724,7 @@
      "rough": "堅い",
      "rough_past": "1/10",
      "status": "provisional",
-     "odds_at": "14:40",
+     "odds_at": "15:10",
      "picks": [],
      "top": [
       {
@@ -765,7 +749,7 @@
        "name": "クロワデュノール",
        "ai_win": 15,
        "odds": 6.0,
-       "buy_line_win": "7.2〜7.8倍"
+       "buy_line_win": "7.1〜7.8倍"
       }
      ]
     },
