@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:40:31",
+ "generated_at": "2026-11-29T16:05:40",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -681,7 +681,7 @@
      "race_no": 11,
      "name": "ウェルカムステークス",
      "grade": "",
-     "start": "15:00",
+     "start": "15:01",
      "course": "芝2000m",
      "rough": "平均的",
      "rough_past": "3/9",
@@ -759,9 +759,26 @@
      "course": "芝2400m",
      "rough": "堅い",
      "rough_past": "1/10",
-     "status": "decided",
+     "status": "result",
      "decided_at": "15:35",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 8,
+       "name": "オンブズマン"
+      },
+      {
+       "pos": 2,
+       "umaban": 9,
+       "name": "カランダガン"
+      },
+      {
+       "pos": 3,
+       "umaban": 16,
+       "name": "ダノンデサイル"
+      }
+     ]
     },
     {
      "race_id": "2026112908050812",
@@ -774,7 +791,7 @@
      "rough": "荒れやすい",
      "rough_past": "7/10",
      "status": "provisional",
-     "odds_at": "15:15",
+     "odds_at": "15:45",
      "picks": [],
      "top": [
       {
@@ -789,14 +806,14 @@
        "umaban": 7,
        "name": "リリージョワ",
        "ai_win": 11,
-       "odds": 4.0
+       "odds": 3.9
       },
       {
        "mark": "▲",
        "umaban": 18,
        "name": "エーティーマクフィ",
-       "ai_win": 7,
-       "odds": 8.0
+       "ai_win": 9,
+       "odds": 7.9
       }
      ]
     }
