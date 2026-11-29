@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:35:39",
+ "generated_at": "2026-11-29T14:50:53",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -611,7 +611,7 @@
      "course": "ダート1400m",
      "rough": "荒れやすい",
      "rough_past": "3/5",
-     "status": "decided",
+     "status": "result",
      "decided_at": "14:20",
      "picks": [
       {
@@ -621,9 +621,28 @@
        "odds": 14.1,
        "ev": 1.171,
        "stake": 300,
-       "finish": null
+       "finish": 4
       }
-     ]
+     ],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 15,
+       "name": "ゴーゴーパンチ"
+      },
+      {
+       "pos": 2,
+       "umaban": 16,
+       "name": "アバレリュウ"
+      },
+      {
+       "pos": 3,
+       "umaban": 2,
+       "name": "ダイシンリンク"
+      }
+     ],
+     "net": -300,
+     "hit": false
     },
     {
      "race_id": "2026112908050810",
@@ -690,32 +709,32 @@
      "rough": "荒れやすい",
      "rough_past": "5/10",
      "status": "provisional",
-     "odds_at": "14:15",
+     "odds_at": "14:45",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 11,
        "name": "ニシキギミッチー",
-       "ai_win": 23,
-       "odds": 4.4,
-       "buy_line_win": "4.8〜5.2倍"
+       "ai_win": 24,
+       "odds": 4.3,
+       "buy_line_win": "4.5〜4.9倍"
       },
       {
        "mark": "○",
        "umaban": 10,
        "name": "ルークススペイ",
-       "ai_win": 16,
-       "odds": 4.8,
-       "buy_line_win": "6.8〜7.5倍"
+       "ai_win": 17,
+       "odds": 4.2,
+       "buy_line_win": "6.4〜7.0倍"
       },
       {
        "mark": "▲",
        "umaban": 3,
        "name": "ノーブルロジャー",
        "ai_win": 12,
-       "odds": 5.5,
-       "buy_line_win": "9.6〜10.4倍"
+       "odds": 5.6,
+       "buy_line_win": "9.1〜9.9倍"
       }
      ]
     },
@@ -730,7 +749,7 @@
      "rough": "堅い",
      "rough_past": "1/10",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "14:40",
      "picks": [],
      "top": [
       {
@@ -738,24 +757,24 @@
        "umaban": 8,
        "name": "オンブズマン",
        "ai_win": 21,
-       "odds": 4.5,
-       "buy_line_win": "5.1〜5.6倍"
+       "odds": 4.6,
+       "buy_line_win": "5.2〜5.6倍"
       },
       {
        "mark": "○",
-       "umaban": 4,
-       "name": "クロワデュノール",
+       "umaban": 9,
+       "name": "カランダガン",
        "ai_win": 16,
-       "odds": 6.2,
-       "buy_line_win": "7.1〜7.7倍"
+       "odds": 5.0,
+       "buy_line_win": "6.7〜7.3倍"
       },
       {
        "mark": "▲",
-       "umaban": 6,
-       "name": "マスカレードボール",
-       "ai_win": 16,
+       "umaban": 4,
+       "name": "クロワデュノール",
+       "ai_win": 15,
        "odds": 6.0,
-       "buy_line_win": "7.1〜7.7倍"
+       "buy_line_win": "7.2〜7.8倍"
       }
      ]
     },
