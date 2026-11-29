@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T14:15:21",
+ "generated_at": "2026-11-29T14:20:26",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -594,41 +594,17 @@
      "course": "ダート1400m",
      "rough": "荒れやすい",
      "rough_past": "3/5",
-     "status": "provisional",
-     "odds_at": "13:55",
+     "status": "decided",
+     "decided_at": "14:20",
      "picks": [
       {
-       "umaban": 15,
-       "name": "ゴーゴーパンチ",
-       "type": "単勝",
-       "odds": 19.2,
-       "ev": 1.116
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 4,
-       "name": "アルカディアカフェ",
-       "ai_win": 53,
-       "odds": 1.5,
-       "buy_line_win": "2.1〜2.3倍"
-      },
-      {
-       "mark": "○",
        "umaban": 8,
        "name": "ジェイエルキャリア",
-       "ai_win": 6,
-       "odds": 15.8,
-       "buy_line_win": "17.3〜18.9倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 5,
-       "name": "ベルブリエ",
-       "ai_win": 6,
-       "odds": 11.5,
-       "buy_line_win": "18.5〜20.0倍"
+       "type": "単勝",
+       "odds": 14.1,
+       "ev": 1.171,
+       "stake": 300,
+       "finish": null
       }
      ]
     },
