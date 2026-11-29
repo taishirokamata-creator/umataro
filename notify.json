@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:10:10",
+ "generated_at": "2026-11-29T15:25:23",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -685,9 +685,26 @@
      "course": "芝2000m",
      "rough": "平均的",
      "rough_past": "3/9",
-     "status": "decided",
+     "status": "result",
      "decided_at": "14:55",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 6,
+       "name": "ゴーラッキー"
+      },
+      {
+       "pos": 2,
+       "umaban": 11,
+       "name": "ログラール"
+      },
+      {
+       "pos": 3,
+       "umaban": 3,
+       "name": "スピンザブラッド"
+      }
+     ]
     },
     {
      "race_id": "2026112908050811",
@@ -764,29 +781,29 @@
      "rough": "荒れやすい",
      "rough_past": "7/10",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "15:15",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 16,
        "name": "ビッグシーザー",
-       "ai_win": 37,
+       "ai_win": 38,
        "odds": null
       },
       {
        "mark": "○",
        "umaban": 7,
        "name": "リリージョワ",
-       "ai_win": 17,
-       "odds": 2.9
+       "ai_win": 11,
+       "odds": 4.0
       },
       {
        "mark": "▲",
        "umaban": 18,
        "name": "エーティーマクフィ",
        "ai_win": 7,
-       "odds": 9.3
+       "odds": 8.0
       }
      ]
     }
