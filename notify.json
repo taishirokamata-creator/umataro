@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:15:44",
+ "generated_at": "2026-11-30T10:45:53",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -62,43 +62,9 @@
      "course": "ダート1600m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "09:50",
-     "picks": [
-      {
-       "umaban": 5,
-       "name": "アオイノリプー",
-       "type": "単勝",
-       "odds": 12.5,
-       "ev": 1.158
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 8,
-       "name": "サトノフルーク",
-       "ai_win": 49,
-       "odds": 1.5,
-       "buy_line_win": "2.2〜2.4倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 10,
-       "name": "ポッドコーディア",
-       "ai_win": 14,
-       "odds": 6.4,
-       "buy_line_win": "7.8〜8.5倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 5,
-       "name": "アオイノリプー",
-       "ai_win": 9,
-       "odds": 12.5,
-       "buy_line_win": "11.9〜13.0倍"
-      }
-     ]
+     "status": "decided",
+     "decided_at": "10:45",
+     "picks": []
     },
     {
      "race_id": "2026113005050904",
@@ -111,32 +77,40 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
-     "picks": [],
+     "odds_at": "10:25",
+     "picks": [
+      {
+       "umaban": 3,
+       "name": "ディアスポラ",
+       "type": "単勝",
+       "odds": 12.7,
+       "ev": 1.123
+      }
+     ],
      "top": [
       {
        "mark": "◎",
        "umaban": 2,
        "name": "ノーブルクライ",
        "ai_win": 29,
-       "odds": 2.9,
-       "buy_line_win": "3.7〜4.1倍"
+       "odds": 3.3,
+       "buy_line_win": "3.8〜4.1倍"
       },
       {
        "mark": "○",
        "umaban": 7,
        "name": "サルヴァトーレ",
-       "ai_win": 26,
-       "odds": 2.6,
+       "ai_win": 25,
+       "odds": 2.5,
        "buy_line_win": "4.3〜4.7倍"
       },
       {
        "mark": "▲",
        "umaban": 4,
        "name": "パワーホール",
-       "ai_win": 21,
-       "odds": 4.0,
-       "buy_line_win": "5.2〜5.7倍"
+       "ai_win": 19,
+       "odds": 4.3,
+       "buy_line_win": "5.8〜6.3倍"
       }
      ]
     },
