@@ -1,6 +1,2842 @@
 {
- "generated_at": "2026-12-03T20:00:05",
+ "generated_at": "2026-12-03T21:00:34",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
- "days": []
+ "days": [
+  {
+   "date": "2026-12-05",
+   "is_today": false,
+   "races": [
+    {
+     "race_id": "2026120507040101",
+     "venue": "中京",
+     "race_no": 1,
+     "name": "",
+     "grade": "",
+     "start": "09:40",
+     "course": "ダート1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "シャローフォレスト",
+       "ai_win": 30,
+       "odds": null,
+       "buy_line_win": "3.6〜3.9倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ライヴバーボン",
+       "ai_win": 28,
+       "odds": null,
+       "buy_line_win": "3.9〜4.2倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "クリコキアナ",
+       "ai_win": 8,
+       "odds": null,
+       "buy_line_win": "13.7〜15.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050101",
+     "venue": "阪神",
+     "race_no": 1,
+     "name": "",
+     "grade": "",
+     "start": "09:50",
+     "course": "ダート1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "グラスアステール",
+       "ai_win": 31,
+       "odds": null,
+       "buy_line_win": "3.5〜3.8倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ゴールデンレシオ",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.4〜7.0倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "グランヴァレイ",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "6.8〜7.4倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050101",
+     "venue": "中山",
+     "race_no": 1,
+     "name": "",
+     "grade": "",
+     "start": "10:00",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ケッパレ",
+       "ai_win": 69,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ルスデルカミーノ",
+       "ai_win": 10,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "シュネルアステリア",
+       "ai_win": 10,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040102",
+     "venue": "中京",
+     "race_no": 2,
+     "name": "",
+     "grade": "",
+     "start": "10:10",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ケイアイアマゾン",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.9〜6.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "エコロストーム",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.5〜9.3倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ガムラスタン",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.6〜10.4倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050102",
+     "venue": "阪神",
+     "race_no": 2,
+     "name": "",
+     "grade": "",
+     "start": "10:20",
+     "course": "芝1600m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "レーヴドヒロイン",
+       "ai_win": 23,
+       "odds": null,
+       "buy_line_win": "4.9〜5.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "マーゴットマシェリ",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.7〜6.2倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ハニーベル",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.3〜8.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050102",
+     "venue": "中山",
+     "race_no": 2,
+     "name": "",
+     "grade": "",
+     "start": "10:30",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "マルスレジーナ",
+       "ai_win": 35,
+       "odds": null,
+       "buy_line_win": "3.1〜3.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ルージュロマーナ",
+       "ai_win": 25,
+       "odds": null,
+       "buy_line_win": "4.4〜4.8倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "コーズダンサー",
+       "ai_win": 25,
+       "odds": null,
+       "buy_line_win": "4.4〜4.8倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040103",
+     "venue": "中京",
+     "race_no": 3,
+     "name": "",
+     "grade": "",
+     "start": "10:40",
+     "course": "ダート1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "トワイライトビュー",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.3〜6.9倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "メティエダール",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.5〜8.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "カフジクロミエ",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.6〜8.3倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050103",
+     "venue": "阪神",
+     "race_no": 3,
+     "name": "",
+     "grade": "",
+     "start": "10:50",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ジュンヴァグネル",
+       "ai_win": 35,
+       "odds": null,
+       "buy_line_win": "3.1〜3.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ゴールドシューター",
+       "ai_win": 24,
+       "odds": null,
+       "buy_line_win": "4.6〜5.0倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ボビーザグレート",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "8.1〜8.8倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050103",
+     "venue": "中山",
+     "race_no": 3,
+     "name": "",
+     "grade": "",
+     "start": "11:00",
+     "course": "芝1600m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "スターマイン",
+       "ai_win": 23,
+       "odds": null,
+       "buy_line_win": "4.9〜5.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "フォンターナドーロ",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.1〜5.5倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "コスモティタノ",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.2〜8.9倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040104",
+     "venue": "中京",
+     "race_no": 4,
+     "name": "",
+     "grade": "",
+     "start": "11:10",
+     "course": "芝1600m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ラガッタレアーレ",
+       "ai_win": 29,
+       "odds": null,
+       "buy_line_win": "3.9〜4.2倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ロインクロス",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.0〜6.6倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ジャンゴッド",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.8〜8.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050104",
+     "venue": "阪神",
+     "race_no": 4,
+     "name": "",
+     "grade": "",
+     "start": "11:20",
+     "course": "芝1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "フィネスブレード",
+       "ai_win": 33,
+       "odds": null,
+       "buy_line_win": "3.3〜3.6倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ジーティーギャング",
+       "ai_win": 28,
+       "odds": null,
+       "buy_line_win": "4.0〜4.3倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "エフティヒア",
+       "ai_win": 20,
+       "odds": null,
+       "buy_line_win": "5.6〜6.2倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050104",
+     "venue": "中山",
+     "race_no": 4,
+     "name": "",
+     "grade": "",
+     "start": "11:30",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ルボワ",
+       "ai_win": 37,
+       "odds": null,
+       "buy_line_win": "3.0〜3.2倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ブロンクス",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.5〜8.2倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ニシノイブシギン",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.5〜9.3倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040105",
+     "venue": "中京",
+     "race_no": 5,
+     "name": "",
+     "grade": "",
+     "start": "12:00",
+     "course": "芝2000m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "サトノセブンス",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "6.8〜7.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "エコロリンド",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "6.8〜7.4倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "シャーロットタウン",
+       "ai_win": 10,
+       "odds": null,
+       "buy_line_win": "11.1〜12.1倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050105",
+     "venue": "阪神",
+     "race_no": 5,
+     "name": "",
+     "grade": "",
+     "start": "12:10",
+     "course": "芝2000m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ドラゴンファントム",
+       "ai_win": 24,
+       "odds": null,
+       "buy_line_win": "4.5〜4.9倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "エアヘンドリックス",
+       "ai_win": 20,
+       "odds": null,
+       "buy_line_win": "5.4〜5.9倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ヴェレアモー",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.4〜7.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050105",
+     "venue": "中山",
+     "race_no": 5,
+     "name": "",
+     "grade": "",
+     "start": "12:20",
+     "course": "芝2000m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "サンリットブーケ",
+       "ai_win": 30,
+       "odds": null,
+       "buy_line_win": "3.7〜4.0倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ディノフェリス",
+       "ai_win": 25,
+       "odds": null,
+       "buy_line_win": "4.4〜4.8倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "フロントページ",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.8〜8.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040106",
+     "venue": "中京",
+     "race_no": 6,
+     "name": "",
+     "grade": "",
+     "start": "12:30",
+     "course": "ダート1900m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ステイアンビシャス",
+       "ai_win": 27,
+       "odds": null,
+       "buy_line_win": "4.1〜4.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ブルーメサンライズ",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.8〜6.3倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "エコロスパーダ",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.8〜8.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050106",
+     "venue": "阪神",
+     "race_no": 6,
+     "name": "",
+     "grade": "",
+     "start": "12:40",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "モズノブリン",
+       "ai_win": 25,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ホーショプレート",
+       "ai_win": 15,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ミネルヴァ",
+       "ai_win": 13,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050106",
+     "venue": "中山",
+     "race_no": 6,
+     "name": "",
+     "grade": "",
+     "start": "12:50",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ツリートッパー",
+       "ai_win": 32,
+       "odds": null,
+       "buy_line_win": "3.5〜3.8倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "アーヴディレージュ",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.8〜8.6倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ニューマン",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "8.8〜9.6倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040107",
+     "venue": "中京",
+     "race_no": 7,
+     "name": "",
+     "grade": "",
+     "start": "13:00",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ゼンノフォトン",
+       "ai_win": 18,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ペイシャクロス",
+       "ai_win": 12,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ラッキーバック",
+       "ai_win": 10,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050107",
+     "venue": "阪神",
+     "race_no": 7,
+     "name": "",
+     "grade": "",
+     "start": "13:10",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "アチーヴァー",
+       "ai_win": 27,
+       "odds": null,
+       "buy_line_win": "4.1〜4.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "レッドフレーザー",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.3〜9.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ビズロード",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.7〜9.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050107",
+     "venue": "中山",
+     "race_no": 7,
+     "name": "",
+     "grade": "",
+     "start": "13:20",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "トモジャシーマ",
+       "ai_win": 15,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ブーケドリス",
+       "ai_win": 14,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "シェリアドレ",
+       "ai_win": 12,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040108",
+     "venue": "中京",
+     "race_no": 8,
+     "name": "",
+     "grade": "",
+     "start": "13:30",
+     "course": "芝2000m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "アメテュストス",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "8.0〜8.8倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ウインポセイドン",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.0〜9.9倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "フィンガーレイクス",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.0〜9.9倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050108",
+     "venue": "阪神",
+     "race_no": 8,
+     "name": "さざんか賞",
+     "grade": "",
+     "start": "13:45",
+     "course": "芝1200m",
+     "rough": "堅い",
+     "rough_past": "0/9",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ヒメハッカ",
+       "ai_win": 26,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ゴールドショーマン",
+       "ai_win": 20,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ミハテヌユメ",
+       "ai_win": 17,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050108",
+     "venue": "中山",
+     "race_no": 8,
+     "name": "イルミネーションジャンプステークス",
+     "grade": "",
+     "start": "13:55",
+     "course": "障害3570m",
+     "rough": "荒れやすい",
+     "rough_past": "5/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ネビーイーム",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.0〜5.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ヴェールランス",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.6〜9.3倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "アトラクティーボ",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.1〜10.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040109",
+     "venue": "中京",
+     "race_no": 9,
+     "name": "こうやまき賞",
+     "grade": "",
+     "start": "14:05",
+     "course": "芝1600m",
+     "rough": "堅い",
+     "rough_past": "0/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "メイショウセイクウ",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.0〜5.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "インテルラゴス",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.0〜5.5倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "サウンズオーサム",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.8〜8.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050109",
+     "venue": "阪神",
+     "race_no": 9,
+     "name": "",
+     "grade": "",
+     "start": "14:20",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ビービーシナジー",
+       "ai_win": 12,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "メモリーグラス",
+       "ai_win": 11,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "カーリキュー",
+       "ai_win": 11,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050109",
+     "venue": "中山",
+     "race_no": 9,
+     "name": "葉牡丹賞",
+     "grade": "",
+     "start": "14:30",
+     "course": "芝2000m",
+     "rough": "平均的",
+     "rough_past": "3/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ヴェトロテンペスタ",
+       "ai_win": 31,
+       "odds": null,
+       "buy_line_win": "3.5〜3.9倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ホウオウワールド",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.0〜5.5倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ノドゥス",
+       "ai_win": 9,
+       "odds": null,
+       "buy_line_win": "11.8〜12.8倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040110",
+     "venue": "中京",
+     "race_no": 10,
+     "name": "中京日経賞",
+     "grade": "",
+     "start": "14:40",
+     "course": "ダート1800m",
+     "rough": "平均的",
+     "rough_past": "4/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ヴァンアグレアブル",
+       "ai_win": 10,
+       "odds": null,
+       "buy_line_win": "11.1〜12.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "アンティスマ",
+       "ai_win": 10,
+       "odds": null,
+       "buy_line_win": "11.1〜12.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "エリーニック",
+       "ai_win": 10,
+       "odds": null,
+       "buy_line_win": "11.1〜12.1倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050110",
+     "venue": "阪神",
+     "race_no": 10,
+     "name": "妙見山ステークス",
+     "grade": "",
+     "start": "14:55",
+     "course": "ダート1200m",
+     "rough": "平均的",
+     "rough_past": "2/5",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "メイショウバルク",
+       "ai_win": 20,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ローズカリス",
+       "ai_win": 15,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ハリーケーン",
+       "ai_win": 11,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050110",
+     "venue": "中山",
+     "race_no": 10,
+     "name": "鹿島特別",
+     "grade": "",
+     "start": "15:05",
+     "course": "ダート1800m",
+     "rough": "平均的",
+     "rough_past": "3/8",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ドゥマーヴェリック",
+       "ai_win": 48,
+       "odds": null,
+       "buy_line_win": "2.3〜2.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ミスターキャンベラ",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.7〜6.2倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "コンティオ",
+       "ai_win": 7,
+       "odds": null,
+       "buy_line_win": "15.1〜16.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040111",
+     "venue": "中京",
+     "race_no": 11,
+     "name": "飛騨ステークス",
+     "grade": "",
+     "start": "15:15",
+     "course": "芝1600m",
+     "rough": "平均的",
+     "rough_past": "2/6",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ビップディラン",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.6〜8.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "グローリーリンク",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.6〜8.3倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "アンドゥーリル",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.6〜8.3倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050111",
+     "venue": "阪神",
+     "race_no": 11,
+     "name": "鳴尾記念",
+     "grade": "G3",
+     "start": "15:30",
+     "course": "芝1800m",
+     "rough": "平均的",
+     "rough_past": "3/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ガイアメンテ",
+       "ai_win": 9,
+       "odds": null,
+       "buy_line_win": "12.8〜13.9倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ロードデルレイ",
+       "ai_win": 8,
+       "odds": null,
+       "buy_line_win": "13.3〜14.5倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "サトノシャイニング",
+       "ai_win": 8,
+       "odds": null,
+       "buy_line_win": "13.3〜14.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050111",
+     "venue": "中山",
+     "race_no": 11,
+     "name": "スポーツニッポン賞ステイヤーズステークス",
+     "grade": "G2",
+     "start": "15:45",
+     "course": "芝3600m",
+     "rough": "平均的",
+     "rough_past": "4/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ローシャムパーク",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "6.9〜7.6倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "チャックネイト",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.4〜8.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ショウナンラプンタ",
+       "ai_win": 11,
+       "odds": null,
+       "buy_line_win": "10.4〜11.3倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120507040112",
+     "venue": "中京",
+     "race_no": 12,
+     "name": "",
+     "grade": "",
+     "start": "16:00",
+     "course": "芝1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "フロンティエール",
+       "ai_win": 29,
+       "odds": null,
+       "buy_line_win": "3.7〜4.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ミスターマーボー",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.8〜9.6倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "エグジスタンス",
+       "ai_win": 9,
+       "odds": null,
+       "buy_line_win": "12.6〜13.8倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120509050112",
+     "venue": "阪神",
+     "race_no": 12,
+     "name": "",
+     "grade": "",
+     "start": "16:10",
+     "course": "芝2000m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ティタノマキア",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.7〜6.2倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ピカキウイ",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.4〜7.0倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "マイリトルヒーロー",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.4〜7.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120506050112",
+     "venue": "中山",
+     "race_no": 12,
+     "name": "",
+     "grade": "",
+     "start": "16:20",
+     "course": "芝1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "リヴァイ",
+       "ai_win": 20,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ラミアメンテ",
+       "ai_win": 13,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ウィングブルー",
+       "ai_win": 13,
+       "odds": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "is_today": false,
+   "races": [
+    {
+     "race_id": "2026120609050201",
+     "venue": "阪神",
+     "race_no": 1,
+     "name": "",
+     "grade": "",
+     "start": "09:40",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "エイントノーウェイ",
+       "ai_win": 36,
+       "odds": null,
+       "buy_line_win": "3.1〜3.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "バケットリズム",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "7.1〜7.7倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "マンノアルテミス",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "7.1〜7.7倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050201",
+     "venue": "中山",
+     "race_no": 1,
+     "name": "",
+     "grade": "",
+     "start": "09:50",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ギムナシオン",
+       "ai_win": 40,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ポッドエステラ",
+       "ai_win": 19,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "クロスペンダント",
+       "ai_win": 14,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040201",
+     "venue": "中京",
+     "race_no": 1,
+     "name": "",
+     "grade": "",
+     "start": "10:00",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "プリメラエストレラ",
+       "ai_win": 29,
+       "odds": null,
+       "buy_line_win": "3.7〜4.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "エルゴスフィア",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.7〜6.2倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ヴェールダムール",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "7.0〜7.7倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050202",
+     "venue": "阪神",
+     "race_no": 2,
+     "name": "",
+     "grade": "",
+     "start": "10:10",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ライフイズアソング",
+       "ai_win": 42,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ポッドハンター",
+       "ai_win": 16,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "モズデキマリ",
+       "ai_win": 10,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050202",
+     "venue": "中山",
+     "race_no": 2,
+     "name": "",
+     "grade": "",
+     "start": "10:20",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "スーパーユタカ",
+       "ai_win": 35,
+       "odds": null,
+       "buy_line_win": "3.2〜3.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ビクトリーコン",
+       "ai_win": 29,
+       "odds": null,
+       "buy_line_win": "3.7〜4.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ジーティーカグラ",
+       "ai_win": 9,
+       "odds": null,
+       "buy_line_win": "12.6〜13.8倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040202",
+     "venue": "中京",
+     "race_no": 2,
+     "name": "",
+     "grade": "",
+     "start": "10:30",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "グレイトソン",
+       "ai_win": 30,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ランスオブキング",
+       "ai_win": 15,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ヒッグスボソン",
+       "ai_win": 13,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050203",
+     "venue": "阪神",
+     "race_no": 3,
+     "name": "",
+     "grade": "",
+     "start": "10:40",
+     "course": "芝1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "アルジャンレオ",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.0〜5.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "コジアン",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.9〜6.4倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ジャストワナフライ",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.3〜8.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050203",
+     "venue": "中山",
+     "race_no": 3,
+     "name": "",
+     "grade": "",
+     "start": "10:50",
+     "course": "芝1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ペントザリス",
+       "ai_win": 48,
+       "odds": null,
+       "buy_line_win": "2.3〜2.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "リボンロード",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.0〜6.5倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "セレスタイト",
+       "ai_win": 7,
+       "odds": null,
+       "buy_line_win": "15.2〜16.6倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040203",
+     "venue": "中京",
+     "race_no": 3,
+     "name": "",
+     "grade": "",
+     "start": "11:00",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ナムラヒナギク",
+       "ai_win": 29,
+       "odds": null,
+       "buy_line_win": "3.8〜4.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "テクノピーチ",
+       "ai_win": 21,
+       "odds": null,
+       "buy_line_win": "5.3〜5.7倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ミティリーニ",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.5〜10.4倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050204",
+     "venue": "阪神",
+     "race_no": 4,
+     "name": "",
+     "grade": "",
+     "start": "11:10",
+     "course": "芝2000m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ルーモマカーリ",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.2〜6.7倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ホウオウビースト",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.4〜7.0倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "サンティエリュール",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.4〜7.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050204",
+     "venue": "中山",
+     "race_no": 4,
+     "name": "",
+     "grade": "",
+     "start": "11:20",
+     "course": "障害2880m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ガストン",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "4.9〜5.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "グランナヴィール",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.2〜6.7倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "シュバルツマサムネ",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.2〜6.7倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040204",
+     "venue": "中京",
+     "race_no": 4,
+     "name": "",
+     "grade": "",
+     "start": "11:30",
+     "course": "芝1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "カツダルマ",
+       "ai_win": 16,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "フォルトゥナロッサ",
+       "ai_win": 16,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "コルベータ",
+       "ai_win": 13,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050205",
+     "venue": "阪神",
+     "race_no": 5,
+     "name": "",
+     "grade": "",
+     "start": "12:00",
+     "course": "芝1600m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "シャンスノワール",
+       "ai_win": 22,
+       "odds": null,
+       "buy_line_win": "5.0〜5.5倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "セレニティマリン",
+       "ai_win": 20,
+       "odds": null,
+       "buy_line_win": "5.6〜6.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ネオカロン",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.9〜8.6倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050205",
+     "venue": "中山",
+     "race_no": 5,
+     "name": "",
+     "grade": "",
+     "start": "12:10",
+     "course": "芝1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ヴァインフェスト",
+       "ai_win": 28,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "オーナイロマンシー",
+       "ai_win": 21,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ソーンブッシュ",
+       "ai_win": 8,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040205",
+     "venue": "中京",
+     "race_no": 5,
+     "name": "",
+     "grade": "",
+     "start": "12:20",
+     "course": "芝1600m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ワイドジーガー",
+       "ai_win": 28,
+       "odds": null,
+       "buy_line_win": "4.0〜4.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "モンシャルム",
+       "ai_win": 24,
+       "odds": null,
+       "buy_line_win": "4.7〜5.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "テーオーマカロン",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.0〜6.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050206",
+     "venue": "阪神",
+     "race_no": 6,
+     "name": "",
+     "grade": "",
+     "start": "12:30",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "テクノロージア",
+       "ai_win": 20,
+       "odds": null,
+       "buy_line_win": "5.6〜6.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "サンライズレガシー",
+       "ai_win": 20,
+       "odds": null,
+       "buy_line_win": "5.6〜6.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ビヨンドザトップ",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.1〜10.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050206",
+     "venue": "中山",
+     "race_no": 6,
+     "name": "",
+     "grade": "",
+     "start": "12:40",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "マザーバタフライ",
+       "ai_win": 50,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ニンニン",
+       "ai_win": 15,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "キングボーイ",
+       "ai_win": 12,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040206",
+     "venue": "中京",
+     "race_no": 6,
+     "name": "",
+     "grade": "",
+     "start": "12:50",
+     "course": "ダート1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "フィデリス",
+       "ai_win": 23,
+       "odds": null,
+       "buy_line_win": "4.8〜5.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "メイショウナナユキ",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.1〜7.8倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ナムラティアラ",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.1〜7.8倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050207",
+     "venue": "阪神",
+     "race_no": 7,
+     "name": "",
+     "grade": "",
+     "start": "13:00",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "フィリップヴィル",
+       "ai_win": 32,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ノリヤンモーニン",
+       "ai_win": 22,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "スクワミッシュ",
+       "ai_win": 18,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050207",
+     "venue": "中山",
+     "race_no": 7,
+     "name": "",
+     "grade": "",
+     "start": "13:10",
+     "course": "芝2500m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "キングズトゥルー",
+       "ai_win": 30,
+       "odds": null,
+       "buy_line_win": "3.7〜4.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ラーシャローム",
+       "ai_win": 21,
+       "odds": null,
+       "buy_line_win": "5.2〜5.7倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "アスクデッドヒート",
+       "ai_win": 21,
+       "odds": null,
+       "buy_line_win": "5.2〜5.7倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040207",
+     "venue": "中京",
+     "race_no": 7,
+     "name": "",
+     "grade": "",
+     "start": "13:20",
+     "course": "芝1600m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "サンプレクス",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.6〜7.2倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ムーンライトダイヤ",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.4〜8.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ブルースカイブルー",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.8〜9.6倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050208",
+     "venue": "阪神",
+     "race_no": 8,
+     "name": "",
+     "grade": "",
+     "start": "13:30",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "シーミハットク",
+       "ai_win": 21,
+       "odds": null,
+       "buy_line_win": "5.3〜5.7倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "チュウワカーネギー",
+       "ai_win": 18,
+       "odds": null,
+       "buy_line_win": "6.1〜6.7倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "キープシャイニング",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.9〜8.6倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050208",
+     "venue": "中山",
+     "race_no": 8,
+     "name": "",
+     "grade": "",
+     "start": "13:40",
+     "course": "ダート1200m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "エリカマユーリ",
+       "ai_win": 24,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ショウナンタハティ",
+       "ai_win": 18,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ルイステソーロ",
+       "ai_win": 10,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040208",
+     "venue": "中京",
+     "race_no": 8,
+     "name": "",
+     "grade": "",
+     "start": "13:50",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ココロヅヨサ",
+       "ai_win": 39,
+       "odds": null,
+       "buy_line_win": "2.8〜3.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ホールオブミラーズ",
+       "ai_win": 39,
+       "odds": null,
+       "buy_line_win": "2.8〜3.1倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "サイン",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.3〜10.2倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050209",
+     "venue": "阪神",
+     "race_no": 9,
+     "name": "豊中特別",
+     "grade": "",
+     "start": "14:00",
+     "course": "芝1800m",
+     "rough": "荒れやすい",
+     "rough_past": "5/5",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "グレーヌドジョワ",
+       "ai_win": 29,
+       "odds": null,
+       "buy_line_win": "3.8〜4.1倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "アンジュドジョワ",
+       "ai_win": 26,
+       "odds": null,
+       "buy_line_win": "4.2〜4.6倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ユメハハテシナク",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.5〜10.4倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050209",
+     "venue": "中山",
+     "race_no": 9,
+     "name": "南総ステークス",
+     "grade": "",
+     "start": "14:10",
+     "course": "芝1200m",
+     "rough": "荒れやすい",
+     "rough_past": "5/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "カーヌスティ",
+       "ai_win": 29,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "サトノワーグナー",
+       "ai_win": 17,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "カウンターセブン",
+       "ai_win": 9,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040209",
+     "venue": "中京",
+     "race_no": 9,
+     "name": "栄特別",
+     "grade": "",
+     "start": "14:20",
+     "course": "芝2200m",
+     "rough": "平均的",
+     "rough_past": "3/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ギオンバヤシ",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.4〜10.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ボンドマティーニ",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.4〜10.3倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "エイシンイグニース",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.4〜10.3倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050210",
+     "venue": "阪神",
+     "race_no": 10,
+     "name": "元町ステークス",
+     "grade": "",
+     "start": "14:35",
+     "course": "芝1800m",
+     "rough": "荒れやすい",
+     "rough_past": "5/9",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "アクセス",
+       "ai_win": 25,
+       "odds": null,
+       "buy_line_win": "4.4〜4.8倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "フェアリーライク",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.7〜8.4倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ダノンジャイアン",
+       "ai_win": 12,
+       "odds": null,
+       "buy_line_win": "9.0〜9.9倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050210",
+     "venue": "中山",
+     "race_no": 10,
+     "name": "市川ステークス",
+     "grade": "",
+     "start": "14:45",
+     "course": "ダート1800m",
+     "rough": "荒れやすい",
+     "rough_past": "5/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "リフレックス",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.5〜7.0倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "エアトベーレ",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.7〜9.5倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "リアライズグリント",
+       "ai_win": 13,
+       "odds": null,
+       "buy_line_win": "8.7〜9.5倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040210",
+     "venue": "中京",
+     "race_no": 10,
+     "name": "志摩特別",
+     "grade": "",
+     "start": "15:00",
+     "course": "芝1600m",
+     "rough": "判断材料が少ない",
+     "rough_past": "0/1",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "アンダーザライト",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.7〜6.3倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "オーシャントライブ",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.1〜7.8倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ストップザタイム",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.4〜8.0倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050211",
+     "venue": "阪神",
+     "race_no": 11,
+     "name": "りんくうステークス",
+     "grade": "",
+     "start": "15:10",
+     "course": "ダート1200m",
+     "rough": "堅い",
+     "rough_past": "1/6",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ファムエレガンテ",
+       "ai_win": 18,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "マニバドラ",
+       "ai_win": 12,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "グッジョブ",
+       "ai_win": 9,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050211",
+     "venue": "中山",
+     "race_no": 11,
+     "name": "ラピスラズリステークス",
+     "grade": "L",
+     "start": "15:20",
+     "course": "芝1200m",
+     "rough": "堅い",
+     "rough_past": "1/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ロジケープ",
+       "ai_win": 13,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "エコロレジーナ",
+       "ai_win": 10,
+       "odds": null
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "カウスリップ",
+       "ai_win": 10,
+       "odds": null
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040211",
+     "venue": "中京",
+     "race_no": 11,
+     "name": "チャンピオンズカップ",
+     "grade": "G1",
+     "start": "15:40",
+     "course": "ダート1800m",
+     "rough": "荒れやすい",
+     "rough_past": "7/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 4,
+       "name": "パイロマンサー",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.5〜8.2倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 11,
+       "name": "ミッキーファイト",
+       "ai_win": 10,
+       "odds": null,
+       "buy_line_win": "10.8〜11.8倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 5,
+       "name": "シルバーレシオ",
+       "ai_win": 10,
+       "odds": null,
+       "buy_line_win": "11.2〜12.2倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120609050212",
+     "venue": "阪神",
+     "race_no": 12,
+     "name": "",
+     "grade": "",
+     "start": "16:00",
+     "course": "芝1400m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "ネッタイヤライ",
+       "ai_win": 15,
+       "odds": null,
+       "buy_line_win": "7.4〜8.0倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "マーゴットラヴミー",
+       "ai_win": 14,
+       "odds": null,
+       "buy_line_win": "7.9〜8.6倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "チムグクル",
+       "ai_win": 9,
+       "odds": null,
+       "buy_line_win": "12.0〜13.1倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120606050212",
+     "venue": "中山",
+     "race_no": 12,
+     "name": "",
+     "grade": "",
+     "start": "16:15",
+     "course": "ダート1800m",
+     "rough": "",
+     "rough_past": "",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "レボルシオン",
+       "ai_win": 21,
+       "odds": null,
+       "buy_line_win": "5.1〜5.6倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "モンスターラッシュ",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.9〜6.4倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "サラサチャチャチャ",
+       "ai_win": 17,
+       "odds": null,
+       "buy_line_win": "6.6〜7.2倍"
+      }
+     ]
+    },
+    {
+     "race_id": "2026120607040212",
+     "venue": "中京",
+     "race_no": 12,
+     "name": "鳴海特別",
+     "grade": "",
+     "start": "16:25",
+     "course": "ダート1400m",
+     "rough": "堅い",
+     "rough_past": "2/10",
+     "status": "wait",
+     "odds_at": "",
+     "picks": [],
+     "top": [
+      {
+       "mark": "◎",
+       "umaban": 0,
+       "name": "マーゴットサンズ",
+       "ai_win": 19,
+       "odds": null,
+       "buy_line_win": "5.9〜6.4倍"
+      },
+      {
+       "mark": "○",
+       "umaban": 0,
+       "name": "ルビドゥソレイユ",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "6.8〜7.4倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 0,
+       "name": "ジャックナダル",
+       "ai_win": 16,
+       "odds": null,
+       "buy_line_win": "7.0〜7.6倍"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
