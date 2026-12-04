@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:00:34",
+ "generated_at": "2026-12-04T13:00:31",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -23,27 +23,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 15,
        "name": "シャローフォレスト",
-       "ai_win": 30,
+       "ai_win": 33,
        "odds": null,
-       "buy_line_win": "3.6〜3.9倍"
+       "buy_line_win": "3.3〜3.6倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 11,
        "name": "ライヴバーボン",
        "ai_win": 28,
        "odds": null,
-       "buy_line_win": "3.9〜4.2倍"
+       "buy_line_win": "3.9〜4.3倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 1,
        "name": "クリコキアナ",
-       "ai_win": 8,
+       "ai_win": 7,
        "odds": null,
-       "buy_line_win": "13.7〜15.0倍"
+       "buy_line_win": "14.9〜16.3倍"
       }
      ]
     },
@@ -63,27 +63,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 10,
        "name": "グラスアステール",
-       "ai_win": 31,
+       "ai_win": 33,
        "odds": null,
-       "buy_line_win": "3.5〜3.8倍"
+       "buy_line_win": "3.3〜3.6倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 4,
        "name": "ゴールデンレシオ",
        "ai_win": 17,
        "odds": null,
-       "buy_line_win": "6.4〜7.0倍"
+       "buy_line_win": "6.6〜7.2倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 2,
        "name": "グランヴァレイ",
        "ai_win": 16,
        "odds": null,
-       "buy_line_win": "6.8〜7.4倍"
+       "buy_line_win": "7.0〜7.6倍"
       }
      ]
     },
@@ -103,22 +103,22 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 7,
        "name": "ケッパレ",
-       "ai_win": 69,
+       "ai_win": 68,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ルスデルカミーノ",
+       "umaban": 5,
+       "name": "シュネルアステリア",
        "ai_win": 10,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "シュネルアステリア",
+       "umaban": 9,
+       "name": "ルスデルカミーノ",
        "ai_win": 10,
        "odds": null
       }
@@ -140,27 +140,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 13,
        "name": "ケイアイアマゾン",
-       "ai_win": 19,
+       "ai_win": 18,
        "odds": null,
-       "buy_line_win": "5.9〜6.4倍"
+       "buy_line_win": "6.1〜6.7倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 6,
        "name": "エコロストーム",
        "ai_win": 13,
        "odds": null,
-       "buy_line_win": "8.5〜9.3倍"
+       "buy_line_win": "8.4〜9.2倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 8,
        "name": "ガムラスタン",
        "ai_win": 12,
        "odds": null,
-       "buy_line_win": "9.6〜10.4倍"
+       "buy_line_win": "9.5〜10.4倍"
       }
      ]
     },
@@ -180,27 +180,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
-       "name": "レーヴドヒロイン",
-       "ai_win": 23,
+       "umaban": 2,
+       "name": "マーゴットマシェリ",
+       "ai_win": 22,
        "odds": null,
-       "buy_line_win": "4.9〜5.3倍"
+       "buy_line_win": "5.0〜5.4倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "マーゴットマシェリ",
-       "ai_win": 19,
+       "umaban": 3,
+       "name": "レーヴドヒロイン",
+       "ai_win": 22,
        "odds": null,
-       "buy_line_win": "5.7〜6.2倍"
+       "buy_line_win": "5.0〜5.4倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 12,
        "name": "ハニーベル",
        "ai_win": 15,
        "odds": null,
-       "buy_line_win": "7.3〜8.0倍"
+       "buy_line_win": "7.4〜8.1倍"
       }
      ]
     },
@@ -220,27 +220,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
-       "name": "マルスレジーナ",
-       "ai_win": 35,
+       "umaban": 8,
+       "name": "ルージュロマーナ",
+       "ai_win": 30,
        "odds": null,
-       "buy_line_win": "3.1〜3.4倍"
+       "buy_line_win": "3.7〜4.0倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ルージュロマーナ",
-       "ai_win": 25,
+       "umaban": 11,
+       "name": "マルスレジーナ",
+       "ai_win": 30,
        "odds": null,
-       "buy_line_win": "4.4〜4.8倍"
+       "buy_line_win": "3.7〜4.0倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 7,
        "name": "コーズダンサー",
        "ai_win": 25,
        "odds": null,
-       "buy_line_win": "4.4〜4.8倍"
+       "buy_line_win": "4.3〜4.7倍"
       }
      ]
     },
@@ -260,27 +260,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 11,
        "name": "トワイライトビュー",
-       "ai_win": 17,
+       "ai_win": 20,
        "odds": null,
-       "buy_line_win": "6.3〜6.9倍"
+       "buy_line_win": "5.4〜5.9倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 2,
        "name": "メティエダール",
-       "ai_win": 15,
+       "ai_win": 14,
        "odds": null,
-       "buy_line_win": "7.5〜8.1倍"
+       "buy_line_win": "8.0〜8.7倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 12,
        "name": "カフジクロミエ",
        "ai_win": 14,
        "odds": null,
-       "buy_line_win": "7.6〜8.3倍"
+       "buy_line_win": "8.1〜8.9倍"
       }
      ]
     },
@@ -300,27 +300,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 2,
        "name": "ジュンヴァグネル",
-       "ai_win": 35,
+       "ai_win": 31,
        "odds": null,
-       "buy_line_win": "3.1〜3.4倍"
+       "buy_line_win": "3.5〜3.9倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 7,
        "name": "ゴールドシューター",
-       "ai_win": 24,
+       "ai_win": 28,
        "odds": null,
-       "buy_line_win": "4.6〜5.0倍"
+       "buy_line_win": "3.9〜4.3倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 4,
        "name": "ボビーザグレート",
-       "ai_win": 14,
+       "ai_win": 13,
        "odds": null,
-       "buy_line_win": "8.1〜8.8倍"
+       "buy_line_win": "8.3〜9.0倍"
       }
      ]
     },
@@ -340,27 +340,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 9,
        "name": "スターマイン",
        "ai_win": 23,
        "odds": null,
-       "buy_line_win": "4.9〜5.3倍"
+       "buy_line_win": "4.8〜5.3倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 10,
        "name": "フォンターナドーロ",
-       "ai_win": 22,
+       "ai_win": 20,
        "odds": null,
-       "buy_line_win": "5.1〜5.5倍"
+       "buy_line_win": "5.4〜5.9倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "コスモティタノ",
-       "ai_win": 13,
+       "umaban": 3,
+       "name": "ソウカイファンキー",
+       "ai_win": 14,
        "odds": null,
-       "buy_line_win": "8.2〜8.9倍"
+       "buy_line_win": "7.8〜8.5倍"
       }
      ]
     },
@@ -380,27 +380,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 12,
        "name": "ラガッタレアーレ",
        "ai_win": 29,
        "odds": null,
-       "buy_line_win": "3.9〜4.2倍"
+       "buy_line_win": "3.8〜4.1倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 5,
        "name": "ロインクロス",
        "ai_win": 18,
        "odds": null,
-       "buy_line_win": "6.0〜6.6倍"
+       "buy_line_win": "6.0〜6.5倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "ジャンゴッド",
-       "ai_win": 14,
+       "umaban": 9,
+       "name": "ナイトインチュニス",
+       "ai_win": 12,
        "odds": null,
-       "buy_line_win": "7.8〜8.5倍"
+       "buy_line_win": "8.9〜9.7倍"
       }
      ]
     },
@@ -420,27 +420,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 2,
        "name": "フィネスブレード",
-       "ai_win": 33,
+       "ai_win": 35,
        "odds": null,
-       "buy_line_win": "3.3〜3.6倍"
+       "buy_line_win": "3.1〜3.4倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 5,
        "name": "ジーティーギャング",
-       "ai_win": 28,
+       "ai_win": 24,
        "odds": null,
-       "buy_line_win": "4.0〜4.3倍"
+       "buy_line_win": "4.7〜5.1倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 1,
        "name": "エフティヒア",
        "ai_win": 20,
        "odds": null,
-       "buy_line_win": "5.6〜6.2倍"
+       "buy_line_win": "5.5〜6.0倍"
       }
      ]
     },
@@ -460,24 +460,24 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 4,
        "name": "ルボワ",
-       "ai_win": 37,
+       "ai_win": 38,
        "odds": null,
-       "buy_line_win": "3.0〜3.2倍"
+       "buy_line_win": "2.9〜3.2倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ブロンクス",
-       "ai_win": 15,
+       "umaban": 9,
+       "name": "ニシノイブシギン",
+       "ai_win": 13,
        "odds": null,
-       "buy_line_win": "7.5〜8.2倍"
+       "buy_line_win": "8.5〜9.3倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "ニシノイブシギン",
+       "umaban": 10,
+       "name": "ブロンクス",
        "ai_win": 13,
        "odds": null,
        "buy_line_win": "8.5〜9.3倍"
@@ -500,27 +500,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 15,
        "name": "サトノセブンス",
-       "ai_win": 16,
+       "ai_win": 17,
        "odds": null,
-       "buy_line_win": "6.8〜7.4倍"
+       "buy_line_win": "6.5〜7.1倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 17,
        "name": "エコロリンド",
-       "ai_win": 16,
+       "ai_win": 12,
        "odds": null,
-       "buy_line_win": "6.8〜7.4倍"
+       "buy_line_win": "9.3〜10.2倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 5,
        "name": "シャーロットタウン",
        "ai_win": 10,
        "odds": null,
-       "buy_line_win": "11.1〜12.1倍"
+       "buy_line_win": "10.5〜11.4倍"
       }
      ]
     },
@@ -540,7 +540,7 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 5,
        "name": "ドラゴンファントム",
        "ai_win": 24,
        "odds": null,
@@ -548,19 +548,19 @@
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 4,
        "name": "エアヘンドリックス",
-       "ai_win": 20,
+       "ai_win": 22,
        "odds": null,
-       "buy_line_win": "5.4〜5.9倍"
+       "buy_line_win": "5.1〜5.6倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 3,
        "name": "ヴェレアモー",
-       "ai_win": 17,
+       "ai_win": 15,
        "odds": null,
-       "buy_line_win": "6.4〜7.0倍"
+       "buy_line_win": "7.2〜7.9倍"
       }
      ]
     },
@@ -580,27 +580,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 4,
        "name": "サンリットブーケ",
-       "ai_win": 30,
+       "ai_win": 26,
        "odds": null,
-       "buy_line_win": "3.7〜4.0倍"
+       "buy_line_win": "4.2〜4.6倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 9,
        "name": "ディノフェリス",
-       "ai_win": 25,
+       "ai_win": 26,
        "odds": null,
-       "buy_line_win": "4.4〜4.8倍"
+       "buy_line_win": "4.2〜4.6倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 6,
        "name": "フロントページ",
        "ai_win": 14,
        "odds": null,
-       "buy_line_win": "7.8〜8.5倍"
+       "buy_line_win": "7.6〜8.3倍"
       }
      ]
     },
@@ -620,27 +620,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 13,
        "name": "ステイアンビシャス",
-       "ai_win": 27,
+       "ai_win": 22,
        "odds": null,
-       "buy_line_win": "4.1〜4.4倍"
+       "buy_line_win": "5.1〜5.6倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 10,
        "name": "ブルーメサンライズ",
-       "ai_win": 19,
+       "ai_win": 21,
        "odds": null,
-       "buy_line_win": "5.8〜6.3倍"
+       "buy_line_win": "5.4〜5.8倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 2,
        "name": "エコロスパーダ",
-       "ai_win": 14,
+       "ai_win": 13,
        "odds": null,
-       "buy_line_win": "7.8〜8.5倍"
+       "buy_line_win": "8.3〜9.0倍"
       }
      ]
     },
@@ -660,23 +660,23 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 6,
        "name": "モズノブリン",
-       "ai_win": 25,
+       "ai_win": 27,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 1,
        "name": "ホーショプレート",
-       "ai_win": 15,
+       "ai_win": 16,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 7,
        "name": "ミネルヴァ",
-       "ai_win": 13,
+       "ai_win": 12,
        "odds": null
       }
      ]
@@ -697,27 +697,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 6,
        "name": "ツリートッパー",
-       "ai_win": 32,
+       "ai_win": 28,
        "odds": null,
-       "buy_line_win": "3.5〜3.8倍"
+       "buy_line_win": "3.9〜4.2倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 8,
        "name": "アーヴディレージュ",
-       "ai_win": 14,
+       "ai_win": 15,
        "odds": null,
-       "buy_line_win": "7.8〜8.6倍"
+       "buy_line_win": "7.3〜8.0倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 11,
        "name": "ニューマン",
-       "ai_win": 12,
+       "ai_win": 15,
        "odds": null,
-       "buy_line_win": "8.8〜9.6倍"
+       "buy_line_win": "7.3〜8.0倍"
       }
      ]
     },
@@ -737,21 +737,21 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 14,
        "name": "ゼンノフォトン",
-       "ai_win": 18,
+       "ai_win": 19,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 13,
        "name": "ペイシャクロス",
        "ai_win": 12,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 4,
        "name": "ラッキーバック",
        "ai_win": 10,
        "odds": null
@@ -774,27 +774,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 4,
        "name": "アチーヴァー",
-       "ai_win": 27,
+       "ai_win": 30,
        "odds": null,
-       "buy_line_win": "4.1〜4.5倍"
+       "buy_line_win": "3.7〜4.0倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 12,
        "name": "レッドフレーザー",
        "ai_win": 13,
        "odds": null,
-       "buy_line_win": "8.3〜9.1倍"
+       "buy_line_win": "8.2〜9.0倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "ビズロード",
+       "umaban": 6,
+       "name": "ゲタリア",
        "ai_win": 13,
        "odds": null,
-       "buy_line_win": "8.7〜9.5倍"
+       "buy_line_win": "8.4〜9.2倍"
       }
      ]
     },
@@ -814,23 +814,23 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
-       "name": "トモジャシーマ",
+       "umaban": 8,
+       "name": "シェリアドレ",
        "ai_win": 15,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 7,
        "name": "ブーケドリス",
        "ai_win": 14,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "シェリアドレ",
-       "ai_win": 12,
+       "umaban": 4,
+       "name": "トモジャシーマ",
+       "ai_win": 11,
        "odds": null
       }
      ]
@@ -851,27 +851,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 15,
        "name": "アメテュストス",
        "ai_win": 14,
        "odds": null,
-       "buy_line_win": "8.0〜8.8倍"
+       "buy_line_win": "7.7〜8.4倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ウインポセイドン",
-       "ai_win": 12,
+       "umaban": 17,
+       "name": "フィンガーレイクス",
+       "ai_win": 14,
        "odds": null,
-       "buy_line_win": "9.0〜9.9倍"
+       "buy_line_win": "7.7〜8.4倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "フィンガーレイクス",
-       "ai_win": 12,
+       "umaban": 2,
+       "name": "ウインポセイドン",
+       "ai_win": 10,
        "odds": null,
-       "buy_line_win": "9.0〜9.9倍"
+       "buy_line_win": "10.5〜11.5倍"
       }
      ]
     },
@@ -891,23 +891,23 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 7,
        "name": "ヒメハッカ",
-       "ai_win": 26,
+       "ai_win": 28,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 1,
        "name": "ゴールドショーマン",
-       "ai_win": 20,
+       "ai_win": 18,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 2,
        "name": "ミハテヌユメ",
-       "ai_win": 17,
+       "ai_win": 15,
        "odds": null
       }
      ]
@@ -928,27 +928,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 1,
        "name": "ネビーイーム",
-       "ai_win": 22,
+       "ai_win": 26,
        "odds": null,
-       "buy_line_win": "5.0〜5.4倍"
+       "buy_line_win": "4.2〜4.6倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 5,
        "name": "ヴェールランス",
-       "ai_win": 13,
+       "ai_win": 11,
        "odds": null,
-       "buy_line_win": "8.6〜9.3倍"
+       "buy_line_win": "9.9〜10.8倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 6,
        "name": "アトラクティーボ",
-       "ai_win": 12,
+       "ai_win": 11,
        "odds": null,
-       "buy_line_win": "9.1〜10.0倍"
+       "buy_line_win": "9.9〜10.8倍"
       }
      ]
     },
@@ -968,27 +968,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
-       "name": "メイショウセイクウ",
-       "ai_win": 22,
-       "odds": null,
-       "buy_line_win": "5.0〜5.5倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 0,
+       "umaban": 4,
        "name": "インテルラゴス",
        "ai_win": 22,
        "odds": null,
        "buy_line_win": "5.0〜5.5倍"
       },
       {
+       "mark": "○",
+       "umaban": 3,
+       "name": "メイショウセイクウ",
+       "ai_win": 21,
+       "odds": null,
+       "buy_line_win": "5.1〜5.6倍"
+      },
+      {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 5,
        "name": "サウンズオーサム",
        "ai_win": 14,
        "odds": null,
-       "buy_line_win": "7.8〜8.5倍"
+       "buy_line_win": "7.9〜8.6倍"
       }
      ]
     },
@@ -1008,23 +1008,23 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 12,
+       "name": "キャッチアシーフ",
+       "ai_win": 16,
+       "odds": null
+      },
+      {
+       "mark": "○",
+       "umaban": 1,
        "name": "ビービーシナジー",
        "ai_win": 12,
        "odds": null
       },
       {
-       "mark": "○",
-       "umaban": 0,
-       "name": "メモリーグラス",
-       "ai_win": 11,
-       "odds": null
-      },
-      {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 14,
        "name": "カーリキュー",
-       "ai_win": 11,
+       "ai_win": 12,
        "odds": null
       }
      ]
@@ -1045,7 +1045,7 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 8,
        "name": "ヴェトロテンペスタ",
        "ai_win": 31,
        "odds": null,
@@ -1053,15 +1053,15 @@
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 3,
        "name": "ホウオウワールド",
-       "ai_win": 22,
+       "ai_win": 21,
        "odds": null,
-       "buy_line_win": "5.0〜5.5倍"
+       "buy_line_win": "5.3〜5.8倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 6,
        "name": "ノドゥス",
        "ai_win": 9,
        "odds": null,
@@ -1085,27 +1085,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
-       "name": "ヴァンアグレアブル",
-       "ai_win": 10,
+       "umaban": 8,
+       "name": "アンティスマ",
+       "ai_win": 13,
        "odds": null,
-       "buy_line_win": "11.1〜12.1倍"
+       "buy_line_win": "8.8〜9.6倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "アンティスマ",
-       "ai_win": 10,
+       "umaban": 6,
+       "name": "ヴァンアグレアブル",
+       "ai_win": 9,
        "odds": null,
-       "buy_line_win": "11.1〜12.1倍"
+       "buy_line_win": "11.8〜12.9倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "エリーニック",
-       "ai_win": 10,
+       "umaban": 9,
+       "name": "シェーラ",
+       "ai_win": 9,
        "odds": null,
-       "buy_line_win": "11.1〜12.1倍"
+       "buy_line_win": "11.8〜12.9倍"
       }
      ]
     },
@@ -1125,23 +1125,23 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 6,
        "name": "メイショウバルク",
        "ai_win": 20,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 2,
        "name": "ローズカリス",
        "ai_win": 15,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 8,
        "name": "ハリーケーン",
-       "ai_win": 11,
+       "ai_win": 14,
        "odds": null
       }
      ]
@@ -1162,7 +1162,7 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 1,
        "name": "ドゥマーヴェリック",
        "ai_win": 48,
        "odds": null,
@@ -1170,19 +1170,19 @@
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 4,
        "name": "ミスターキャンベラ",
        "ai_win": 19,
        "odds": null,
-       "buy_line_win": "5.7〜6.2倍"
+       "buy_line_win": "5.8〜6.3倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 8,
        "name": "コンティオ",
-       "ai_win": 7,
+       "ai_win": 10,
        "odds": null,
-       "buy_line_win": "15.1〜16.5倍"
+       "buy_line_win": "11.3〜12.3倍"
       }
      ]
     },
@@ -1202,27 +1202,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 9,
        "name": "ビップディラン",
-       "ai_win": 14,
+       "ai_win": 15,
        "odds": null,
-       "buy_line_win": "7.6〜8.3倍"
+       "buy_line_win": "7.5〜8.2倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "グローリーリンク",
-       "ai_win": 14,
+       "umaban": 5,
+       "name": "ヴォーカライズ",
+       "ai_win": 15,
        "odds": null,
-       "buy_line_win": "7.6〜8.3倍"
+       "buy_line_win": "7.5〜8.2倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "アンドゥーリル",
-       "ai_win": 14,
+       "umaban": 8,
+       "name": "グローリーリンク",
+       "ai_win": 15,
        "odds": null,
-       "buy_line_win": "7.6〜8.3倍"
+       "buy_line_win": "7.5〜8.2倍"
       }
      ]
     },
@@ -1242,27 +1242,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
-       "name": "ガイアメンテ",
+       "umaban": 4,
+       "name": "メイショウハチコウ",
        "ai_win": 9,
        "odds": null,
-       "buy_line_win": "12.8〜13.9倍"
+       "buy_line_win": "11.9〜12.9倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ロードデルレイ",
-       "ai_win": 8,
+       "umaban": 11,
+       "name": "ガイアメンテ",
+       "ai_win": 9,
        "odds": null,
-       "buy_line_win": "13.3〜14.5倍"
+       "buy_line_win": "11.9〜12.9倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "サトノシャイニング",
-       "ai_win": 8,
+       "umaban": 13,
+       "name": "ゾロアストロ",
+       "ai_win": 9,
        "odds": null,
-       "buy_line_win": "13.3〜14.5倍"
+       "buy_line_win": "11.9〜12.9倍"
       }
      ]
     },
@@ -1282,27 +1282,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 9,
        "name": "ローシャムパーク",
-       "ai_win": 16,
+       "ai_win": 14,
        "odds": null,
-       "buy_line_win": "6.9〜7.6倍"
+       "buy_line_win": "8.1〜8.9倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "チャックネイト",
-       "ai_win": 15,
+       "umaban": 14,
+       "name": "ショウナンラプンタ",
+       "ai_win": 14,
        "odds": null,
-       "buy_line_win": "7.4〜8.1倍"
+       "buy_line_win": "8.1〜8.9倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "ショウナンラプンタ",
-       "ai_win": 11,
+       "umaban": 1,
+       "name": "ゴールデンスナップ",
+       "ai_win": 12,
        "odds": null,
-       "buy_line_win": "10.4〜11.3倍"
+       "buy_line_win": "9.1〜9.9倍"
       }
      ]
     },
@@ -1322,27 +1322,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 1,
        "name": "フロンティエール",
-       "ai_win": 29,
+       "ai_win": 31,
        "odds": null,
-       "buy_line_win": "3.7〜4.1倍"
+       "buy_line_win": "3.5〜3.8倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ミスターマーボー",
-       "ai_win": 13,
-       "odds": null,
-       "buy_line_win": "8.8〜9.6倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 0,
+       "umaban": 10,
        "name": "エグジスタンス",
        "ai_win": 9,
        "odds": null,
-       "buy_line_win": "12.6〜13.8倍"
+       "buy_line_win": "11.8〜12.9倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 11,
+       "name": "チュウワメロディー",
+       "ai_win": 9,
+       "odds": null,
+       "buy_line_win": "11.8〜12.9倍"
       }
      ]
     },
@@ -1362,27 +1362,27 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 2,
        "name": "ティタノマキア",
-       "ai_win": 19,
+       "ai_win": 20,
        "odds": null,
-       "buy_line_win": "5.7〜6.2倍"
+       "buy_line_win": "5.6〜6.1倍"
       },
       {
        "mark": "○",
-       "umaban": 0,
-       "name": "ピカキウイ",
-       "ai_win": 17,
+       "umaban": 9,
+       "name": "マイリトルヒーロー",
+       "ai_win": 18,
        "odds": null,
-       "buy_line_win": "6.4〜7.0倍"
+       "buy_line_win": "6.3〜6.8倍"
       },
       {
        "mark": "▲",
-       "umaban": 0,
-       "name": "マイリトルヒーロー",
-       "ai_win": 17,
+       "umaban": 7,
+       "name": "ピカキウイ",
+       "ai_win": 16,
        "odds": null,
-       "buy_line_win": "6.4〜7.0倍"
+       "buy_line_win": "7.0〜7.6倍"
       }
      ]
     },
@@ -1402,23 +1402,23 @@
      "top": [
       {
        "mark": "◎",
-       "umaban": 0,
+       "umaban": 4,
        "name": "リヴァイ",
        "ai_win": 20,
        "odds": null
       },
       {
        "mark": "○",
-       "umaban": 0,
+       "umaban": 3,
        "name": "ラミアメンテ",
-       "ai_win": 13,
+       "ai_win": 14,
        "odds": null
       },
       {
        "mark": "▲",
-       "umaban": 0,
+       "umaban": 16,
        "name": "ウィングブルー",
-       "ai_win": 13,
+       "ai_win": 12,
        "odds": null
       }
      ]
