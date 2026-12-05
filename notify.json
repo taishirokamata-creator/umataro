@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:40:30",
+ "generated_at": "2026-12-05T15:55:40",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1139,41 +1139,17 @@
      "course": "芝1400m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "15:30",
+     "status": "decided",
+     "decided_at": "15:55",
      "picks": [
       {
-       "umaban": 12,
-       "name": "ルージュミレネール",
+       "umaban": 13,
+       "name": "ビーチェマーレ",
        "type": "複勝",
-       "odds": 6.3,
-       "ev": 1.126
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 3,
-       "name": "フルールジェンヌ",
-       "ai_win": 18,
-       "odds": 4.4,
-       "buy_line_win": "6.1〜6.6倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 10,
-       "name": "エグジスタンス",
-       "ai_win": 16,
-       "odds": 6.4,
-       "buy_line_win": "6.7〜7.4倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 1,
-       "name": "フロンティエール",
-       "ai_win": 8,
-       "odds": 7.1,
-       "buy_line_win": "13.7〜15.0倍"
+       "odds": 7.0,
+       "ev": 1.138,
+       "stake": 500,
+       "finish": null
       }
      ]
     },
@@ -1236,16 +1212,8 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "15:20",
-     "picks": [
-      {
-       "umaban": 10,
-       "name": "ジャガード",
-       "type": "複勝",
-       "odds": 9.6,
-       "ev": 1.124
-      }
-     ],
+     "odds_at": "15:50",
+     "picks": [],
      "top": [
       {
        "mark": "◎",
@@ -1265,8 +1233,8 @@
        "mark": "▲",
        "umaban": 7,
        "name": "イゾラフェリーチェ",
-       "ai_win": 15,
-       "odds": 4.5
+       "ai_win": 14,
+       "odds": 4.9
       }
      ]
     }
