@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:25:04",
+ "generated_at": "2026-12-05T15:30:15",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1039,9 +1039,26 @@
      "course": "ダート1800m",
      "rough": "平均的",
      "rough_past": "3/8",
-     "status": "decided",
+     "status": "result",
      "decided_at": "15:00",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 4,
+       "name": "ミスターキャンベラ"
+      },
+      {
+       "pos": 2,
+       "umaban": 1,
+       "name": "ドゥマーヴェリック"
+      },
+      {
+       "pos": 3,
+       "umaban": 11,
+       "name": "アイファーシャドー"
+      }
+     ]
     },
     {
      "race_id": "2026120507040111",
@@ -1122,32 +1139,40 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "15:00",
-     "picks": [],
+     "odds_at": "15:30",
+     "picks": [
+      {
+       "umaban": 12,
+       "name": "ルージュミレネール",
+       "type": "複勝",
+       "odds": 6.3,
+       "ev": 1.126
+      }
+     ],
      "top": [
       {
        "mark": "◎",
        "umaban": 3,
        "name": "フルールジェンヌ",
-       "ai_win": 19,
-       "odds": 4.1,
-       "buy_line_win": "5.8〜6.3倍"
+       "ai_win": 18,
+       "odds": 4.4,
+       "buy_line_win": "6.1〜6.6倍"
       },
       {
        "mark": "○",
        "umaban": 10,
        "name": "エグジスタンス",
-       "ai_win": 14,
-       "odds": 6.1,
-       "buy_line_win": "8.1〜8.9倍"
+       "ai_win": 16,
+       "odds": 6.4,
+       "buy_line_win": "6.7〜7.4倍"
       },
       {
        "mark": "▲",
        "umaban": 1,
        "name": "フロンティエール",
        "ai_win": 8,
-       "odds": 7.5,
-       "buy_line_win": "13.2〜14.4倍"
+       "odds": 7.1,
+       "buy_line_win": "13.7〜15.0倍"
       }
      ]
     },
