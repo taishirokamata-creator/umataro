@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T09:55:24",
+ "generated_at": "2026-12-05T10:05:38",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -59,33 +59,17 @@
      "course": "ダート1800m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "09:41",
-     "picks": [],
-     "top": [
+     "status": "decided",
+     "decided_at": "10:05",
+     "picks": [
       {
-       "mark": "◎",
-       "umaban": 13,
-       "name": "ケイアイアマゾン",
-       "ai_win": 27,
-       "odds": 3.2,
-       "buy_line_win": "4.1〜4.5倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 2,
-       "name": "フランキーバローズ",
-       "ai_win": 18,
-       "odds": 4.8,
-       "buy_line_win": "5.9〜6.5倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 12,
-       "name": "タガノランパート",
-       "ai_win": 10,
-       "odds": 5.0,
-       "buy_line_win": "10.7〜11.7倍"
+       "umaban": 5,
+       "name": "パーシャングレー",
+       "type": "複勝",
+       "odds": 5.8,
+       "ev": 1.104,
+       "stake": 500,
+       "finish": null
       }
      ]
     },
@@ -140,32 +124,32 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:30",
+     "odds_at": "10:00",
      "picks": [],
      "top": [
       {
        "mark": "◎",
-       "umaban": 10,
-       "name": "ファルコシニョーラ",
-       "ai_win": 24,
-       "odds": 5.1,
-       "buy_line_win": "4.6〜5.0倍"
+       "umaban": 11,
+       "name": "マルスレジーナ",
+       "ai_win": 25,
+       "odds": 3.1,
+       "buy_line_win": "4.3〜4.7倍"
       },
       {
        "mark": "○",
        "umaban": 8,
        "name": "ルージュロマーナ",
        "ai_win": 23,
-       "odds": 3.0,
-       "buy_line_win": "4.8〜5.2倍"
+       "odds": 3.1,
+       "buy_line_win": "4.8〜5.3倍"
       },
       {
        "mark": "▲",
-       "umaban": 11,
-       "name": "マルスレジーナ",
-       "ai_win": 18,
-       "odds": 3.2,
-       "buy_line_win": "6.2〜6.7倍"
+       "umaban": 10,
+       "name": "ファルコシニョーラ",
+       "ai_win": 16,
+       "odds": 5.6,
+       "buy_line_win": "6.9〜7.6倍"
       }
      ]
     },
@@ -275,32 +259,32 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "10:00",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 3,
        "name": "ソウカイファンキー",
-       "ai_win": 51,
-       "odds": 1.6,
-       "buy_line_win": "2.2〜2.4倍"
+       "ai_win": 27,
+       "odds": 3.6,
+       "buy_line_win": "4.1〜4.5倍"
       },
       {
        "mark": "○",
        "umaban": 9,
        "name": "スターマイン",
-       "ai_win": 11,
-       "odds": 7.1,
-       "buy_line_win": "10.2〜11.1倍"
+       "ai_win": 19,
+       "odds": 4.0,
+       "buy_line_win": "5.7〜6.2倍"
       },
       {
        "mark": "▲",
        "umaban": 2,
        "name": "チェンジオブペース",
-       "ai_win": 9,
-       "odds": 9.2,
-       "buy_line_win": "12.9〜14.0倍"
+       "ai_win": 14,
+       "odds": 5.3,
+       "buy_line_win": "8.0〜8.7倍"
       }
      ]
     },
