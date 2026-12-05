@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:05:15",
+ "generated_at": "2026-12-05T13:15:26",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -664,32 +664,9 @@
      "course": "ダート1200m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "12:50",
-     "picks": [],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 4,
-       "name": "トモジャシーマ",
-       "ai_win": 16,
-       "odds": 5.8
-      },
-      {
-       "mark": "○",
-       "umaban": 8,
-       "name": "シェリアドレ",
-       "ai_win": 16,
-       "odds": 4.6
-      },
-      {
-       "mark": "▲",
-       "umaban": 7,
-       "name": "ブーケドリス",
-       "ai_win": 11,
-       "odds": 6.9
-      }
-     ]
+     "status": "decided",
+     "decided_at": "13:15",
+     "picks": []
     },
     {
      "race_id": "2026120507040108",
@@ -742,29 +719,29 @@
      "rough": "堅い",
      "rough_past": "0/9",
      "status": "provisional",
-     "odds_at": "12:45",
+     "odds_at": "13:15",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 3,
        "name": "ウォータージェード",
-       "ai_win": 26,
-       "odds": 3.2
+       "ai_win": 27,
+       "odds": 3.3
       },
       {
        "mark": "○",
        "umaban": 7,
        "name": "ヒメハッカ",
-       "ai_win": 26,
-       "odds": 3.2
+       "ai_win": 21,
+       "odds": 3.5
       },
       {
        "mark": "▲",
        "umaban": 1,
        "name": "ゴールドショーマン",
-       "ai_win": 18,
-       "odds": 4.6
+       "ai_win": 20,
+       "odds": 4.4
       }
      ]
     },
