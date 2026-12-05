@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:45:21",
+ "generated_at": "2026-12-05T13:50:32",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -774,41 +774,17 @@
      "course": "障害3570m",
      "rough": "荒れやすい",
      "rough_past": "5/10",
-     "status": "provisional",
-     "odds_at": "13:25",
+     "status": "decided",
+     "decided_at": "13:50",
      "picks": [
       {
        "umaban": 6,
        "name": "アトラクティーボ",
        "type": "単勝",
-       "odds": 14.9,
-       "ev": 1.13
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 1,
-       "name": "ネビーイーム",
-       "ai_win": 18,
-       "odds": 3.6,
-       "buy_line_win": "6.1〜6.7倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 5,
-       "name": "ヴェールランス",
-       "ai_win": 18,
-       "odds": 4.7,
-       "buy_line_win": "6.1〜6.7倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 7,
-       "name": "コンテナワールド",
-       "ai_win": 16,
-       "odds": 6.3,
-       "buy_line_win": "7.1〜7.7倍"
+       "odds": 18.0,
+       "ev": 1.123,
+       "stake": 100,
+       "finish": null
       }
      ]
     },
@@ -863,37 +839,29 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "13:20",
-     "picks": [
-      {
-       "umaban": 16,
-       "name": "ロードトレゾール",
-       "type": "複勝",
-       "odds": 2.8,
-       "ev": 1.102
-      }
-     ],
+     "odds_at": "13:50",
+     "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 1,
        "name": "ビービーシナジー",
-       "ai_win": 28,
-       "odds": 2.9
+       "ai_win": 27,
+       "odds": 3.0
       },
       {
        "mark": "○",
-       "umaban": 6,
-       "name": "レッドスティンガー",
+       "umaban": 16,
+       "name": "ロードトレゾール",
        "ai_win": 19,
-       "odds": 3.9
+       "odds": 4.8
       },
       {
        "mark": "▲",
-       "umaban": 16,
-       "name": "ロードトレゾール",
-       "ai_win": 14,
-       "odds": 6.1
+       "umaban": 6,
+       "name": "レッドスティンガー",
+       "ai_win": 18,
+       "odds": 4.3
       }
      ]
     },
