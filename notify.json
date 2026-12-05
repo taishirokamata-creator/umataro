@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:55:17",
+ "generated_at": "2026-12-05T15:00:28",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -909,7 +909,7 @@
      "race_no": 9,
      "name": "葉牡丹賞",
      "grade": "",
-     "start": "14:30",
+     "start": "14:31",
      "course": "芝2000m",
      "rough": "平均的",
      "rough_past": "3/10",
@@ -1003,35 +1003,9 @@
      "course": "ダート1800m",
      "rough": "平均的",
      "rough_past": "3/8",
-     "status": "provisional",
-     "odds_at": "14:35",
-     "picks": [],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 4,
-       "name": "ミスターキャンベラ",
-       "ai_win": 60,
-       "odds": 1.4,
-       "buy_line_win": "1.8〜2.0倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 1,
-       "name": "ドゥマーヴェリック",
-       "ai_win": 20,
-       "odds": 3.5,
-       "buy_line_win": "5.5〜5.9倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 11,
-       "name": "アイファーシャドー",
-       "ai_win": 6,
-       "odds": 14.0,
-       "buy_line_win": "19.7〜20.0倍"
-      }
-     ]
+     "status": "decided",
+     "decided_at": "15:00",
+     "picks": []
     },
     {
      "race_id": "2026120507040111",
@@ -1084,14 +1058,14 @@
      "rough": "平均的",
      "rough_past": "3/10",
      "status": "provisional",
-     "odds_at": "14:30",
+     "odds_at": "15:00",
      "picks": [
       {
        "umaban": 6,
        "name": "レガーロデルシエロ",
        "type": "複勝",
-       "odds": 5.4,
-       "ev": 1.148
+       "odds": 5.7,
+       "ev": 1.17
       }
      ],
      "top": [
@@ -1100,15 +1074,15 @@
        "umaban": 13,
        "name": "ゾロアストロ",
        "ai_win": 21,
-       "odds": 3.7,
-       "buy_line_win": "5.4〜5.8倍"
+       "odds": 3.6,
+       "buy_line_win": "5.3〜5.8倍"
       },
       {
        "mark": "○",
        "umaban": 1,
        "name": "ホウオウビスケッツ",
        "ai_win": 14,
-       "odds": 6.5,
+       "odds": 6.7,
        "buy_line_win": "7.7〜8.4倍"
       },
       {
@@ -1116,7 +1090,7 @@
        "umaban": 15,
        "name": "サトノシャイニング",
        "ai_win": 11,
-       "odds": 5.9,
+       "odds": 5.6,
        "buy_line_win": "9.7〜10.6倍"
       }
      ]
@@ -1172,39 +1146,31 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
-     "picks": [
-      {
-       "umaban": 18,
-       "name": "サリュエ",
-       "type": "複勝",
-       "odds": 4.7,
-       "ev": 1.129
-      }
-     ],
+     "odds_at": "15:00",
+     "picks": [],
      "top": [
       {
        "mark": "◎",
-       "umaban": 10,
-       "name": "エグジスタンス",
-       "ai_win": 29,
-       "odds": 3.6,
-       "buy_line_win": "3.8〜4.1倍"
+       "umaban": 3,
+       "name": "フルールジェンヌ",
+       "ai_win": 19,
+       "odds": 4.1,
+       "buy_line_win": "5.8〜6.3倍"
       },
       {
        "mark": "○",
-       "umaban": 11,
-       "name": "チュウワメロディー",
-       "ai_win": 10,
-       "odds": 6.6,
-       "buy_line_win": "10.9〜11.9倍"
+       "umaban": 10,
+       "name": "エグジスタンス",
+       "ai_win": 14,
+       "odds": 6.1,
+       "buy_line_win": "8.1〜8.9倍"
       },
       {
        "mark": "▲",
-       "umaban": 3,
-       "name": "フルールジェンヌ",
+       "umaban": 1,
+       "name": "フロンティエール",
        "ai_win": 8,
-       "odds": 7.2,
+       "odds": 7.5,
        "buy_line_win": "13.2〜14.4倍"
       }
      ]
