@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:30:15",
+ "generated_at": "2026-12-05T15:40:26",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1098,33 +1098,17 @@
      "course": "芝3600m",
      "rough": "平均的",
      "rough_past": "4/10",
-     "status": "provisional",
-     "odds_at": "15:15",
-     "picks": [],
-     "top": [
+     "status": "decided",
+     "decided_at": "15:40",
+     "picks": [
       {
-       "mark": "◎",
-       "umaban": 13,
-       "name": "ホーエリート",
-       "ai_win": 22,
-       "odds": 3.4,
-       "buy_line_win": "5.1〜5.5倍"
-      },
-      {
-       "mark": "○",
        "umaban": 9,
        "name": "ローシャムパーク",
-       "ai_win": 15,
-       "odds": 5.9,
-       "buy_line_win": "7.2〜7.9倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 3,
-       "name": "ミラージュナイト",
-       "ai_win": 12,
-       "odds": 5.2,
-       "buy_line_win": "9.1〜10.0倍"
+       "type": "単勝",
+       "odds": 5.3,
+       "ev": 1.105,
+       "stake": 600,
+       "finish": null
       }
      ]
     },
@@ -1187,32 +1171,40 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "15:10",
-     "picks": [],
+     "odds_at": "15:40",
+     "picks": [
+      {
+       "umaban": 9,
+       "name": "マイリトルヒーロー",
+       "type": "単勝",
+       "odds": 4.4,
+       "ev": 1.134
+      }
+     ],
      "top": [
       {
        "mark": "◎",
        "umaban": 9,
        "name": "マイリトルヒーロー",
-       "ai_win": 21,
-       "odds": 4.6,
-       "buy_line_win": "5.2〜5.7倍"
+       "ai_win": 26,
+       "odds": 4.4,
+       "buy_line_win": "4.3〜4.7倍"
       },
       {
        "mark": "○",
-       "umaban": 8,
-       "name": "コスモフィレンツェ",
-       "ai_win": 15,
-       "odds": 4.7,
-       "buy_line_win": "7.4〜8.0倍"
-      },
-      {
-       "mark": "▲",
        "umaban": 2,
        "name": "ティタノマキア",
        "ai_win": 13,
-       "odds": 5.9,
-       "buy_line_win": "8.7〜9.5倍"
+       "odds": 5.4,
+       "buy_line_win": "8.2〜9.0倍"
+      },
+      {
+       "mark": "▲",
+       "umaban": 7,
+       "name": "ピカキウイ",
+       "ai_win": 13,
+       "odds": 4.1,
+       "buy_line_win": "8.2〜9.0倍"
       }
      ]
     },
