@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:15:22",
+ "generated_at": "2026-12-05T14:20:26",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -808,7 +808,7 @@
      "course": "障害3570m",
      "rough": "荒れやすい",
      "rough_past": "5/10",
-     "status": "decided",
+     "status": "result",
      "decided_at": "13:50",
      "picks": [
       {
@@ -818,9 +818,28 @@
        "odds": 18.0,
        "ev": 1.123,
        "stake": 100,
-       "finish": null
+       "finish": 6
       }
-     ]
+     ],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 8,
+       "name": "ブラックバラード"
+      },
+      {
+       "pos": 2,
+       "umaban": 10,
+       "name": "ヴェストラン"
+      },
+      {
+       "pos": 3,
+       "umaban": 2,
+       "name": "メイショウソムリエ"
+      }
+     ],
+     "net": -100,
+     "hit": false
     },
     {
      "race_id": "2026120507040109",
