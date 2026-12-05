@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:55:44",
+ "generated_at": "2026-12-05T16:05:48",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1180,41 +1180,17 @@
      "course": "芝2000m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "15:40",
+     "status": "decided",
+     "decided_at": "16:05",
      "picks": [
       {
        "umaban": 9,
        "name": "マイリトルヒーロー",
        "type": "単勝",
-       "odds": 4.4,
-       "ev": 1.134
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 9,
-       "name": "マイリトルヒーロー",
-       "ai_win": 26,
-       "odds": 4.4,
-       "buy_line_win": "4.3〜4.7倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 2,
-       "name": "ティタノマキア",
-       "ai_win": 13,
-       "odds": 5.4,
-       "buy_line_win": "8.2〜9.0倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 7,
-       "name": "ピカキウイ",
-       "ai_win": 13,
-       "odds": 4.1,
-       "buy_line_win": "8.2〜9.0倍"
+       "odds": 4.2,
+       "ev": 1.103,
+       "stake": 800,
+       "finish": null
       }
      ]
     },
