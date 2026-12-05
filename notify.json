@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:30:47",
+ "generated_at": "2026-12-05T14:35:58",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -920,48 +920,26 @@
      "course": "ダート1800m",
      "rough": "平均的",
      "rough_past": "4/10",
-     "status": "provisional",
-     "odds_at": "14:10",
+     "status": "decided",
+     "decided_at": "14:35",
      "picks": [
+      {
+       "umaban": 16,
+       "name": "カロローザ",
+       "type": "複勝",
+       "odds": 5.9,
+       "ev": 1.123,
+       "stake": 600,
+       "finish": null
+      },
       {
        "umaban": 5,
        "name": "カルミアクラウン",
        "type": "複勝",
-       "odds": 4.7,
-       "ev": 1.129
-      },
-      {
-       "umaban": 13,
-       "name": "マタミカンサン",
-       "type": "複勝",
-       "odds": 4.7,
-       "ev": 1.109
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 8,
-       "name": "アンティスマ",
-       "ai_win": 15,
-       "odds": 4.4,
-       "buy_line_win": "7.5〜8.1倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 14,
-       "name": "エイコーンドリーム",
-       "ai_win": 15,
-       "odds": 5.7,
-       "buy_line_win": "7.5〜8.1倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 12,
-       "name": "エリーニック",
-       "ai_win": 9,
-       "odds": 8.1,
-       "buy_line_win": "12.1〜13.2倍"
+       "odds": 4.9,
+       "ev": 1.112,
+       "stake": 700,
+       "finish": null
       }
      ]
     },
@@ -1021,32 +999,32 @@
      "rough": "平均的",
      "rough_past": "3/8",
      "status": "provisional",
-     "odds_at": "14:05",
+     "odds_at": "14:35",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 4,
        "name": "ミスターキャンベラ",
-       "ai_win": 44,
-       "odds": 1.7,
-       "buy_line_win": "2.5〜2.7倍"
+       "ai_win": 60,
+       "odds": 1.4,
+       "buy_line_win": "1.8〜2.0倍"
       },
       {
        "mark": "○",
        "umaban": 1,
        "name": "ドゥマーヴェリック",
-       "ai_win": 27,
-       "odds": 3.2,
-       "buy_line_win": "4.1〜4.5倍"
+       "ai_win": 20,
+       "odds": 3.5,
+       "buy_line_win": "5.5〜5.9倍"
       },
       {
        "mark": "▲",
        "umaban": 11,
        "name": "アイファーシャドー",
-       "ai_win": 8,
-       "odds": 10.7,
-       "buy_line_win": "13.4〜14.6倍"
+       "ai_win": 6,
+       "odds": 14.0,
+       "buy_line_win": "19.7〜20.0倍"
       }
      ]
     },
