@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:35:58",
+ "generated_at": "2026-12-05T14:45:09",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -882,9 +882,26 @@
      "course": "ダート1200m",
      "rough": "",
      "rough_past": "",
-     "status": "decided",
+     "status": "result",
      "decided_at": "14:15",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 1,
+       "name": "ビービーシナジー"
+      },
+      {
+       "pos": 2,
+       "umaban": 4,
+       "name": "ヨシノヤッタルデー"
+      },
+      {
+       "pos": 3,
+       "umaban": 12,
+       "name": "キャッチアシーフ"
+      }
+     ]
     },
     {
      "race_id": "2026120506050109",
@@ -1039,32 +1056,32 @@
      "rough": "平均的",
      "rough_past": "2/6",
      "status": "provisional",
-     "odds_at": "14:15",
+     "odds_at": "14:45",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 8,
        "name": "グローリーリンク",
-       "ai_win": 24,
-       "odds": 3.7,
-       "buy_line_win": "4.6〜5.1倍"
+       "ai_win": 19,
+       "odds": 3.8,
+       "buy_line_win": "5.7〜6.2倍"
       },
       {
        "mark": "○",
        "umaban": 1,
        "name": "アウフヘーベン",
-       "ai_win": 12,
-       "odds": 6.2,
-       "buy_line_win": "8.9〜9.8倍"
+       "ai_win": 13,
+       "odds": 6.3,
+       "buy_line_win": "8.6〜9.4倍"
       },
       {
        "mark": "▲",
-       "umaban": 9,
-       "name": "ビップディラン",
+       "umaban": 4,
+       "name": "アンドゥーリル",
        "ai_win": 11,
-       "odds": 5.9,
-       "buy_line_win": "9.9〜10.8倍"
+       "odds": 7.6,
+       "buy_line_win": "9.6〜10.4倍"
       }
      ]
     },
@@ -1127,32 +1144,32 @@
      "rough": "平均的",
      "rough_past": "4/10",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "14:45",
      "picks": [],
      "top": [
       {
        "mark": "◎",
-       "umaban": 11,
-       "name": "コーチェラバレー",
-       "ai_win": 22,
-       "odds": 3.1,
-       "buy_line_win": "5.1〜5.5倍"
+       "umaban": 13,
+       "name": "ホーエリート",
+       "ai_win": 21,
+       "odds": 3.5,
+       "buy_line_win": "5.2〜5.7倍"
       },
       {
        "mark": "○",
-       "umaban": 13,
-       "name": "ホーエリート",
-       "ai_win": 22,
-       "odds": 3.5,
-       "buy_line_win": "5.1〜5.5倍"
+       "umaban": 9,
+       "name": "ローシャムパーク",
+       "ai_win": 15,
+       "odds": 5.8,
+       "buy_line_win": "7.2〜7.8倍"
       },
       {
        "mark": "▲",
        "umaban": 3,
        "name": "ミラージュナイト",
        "ai_win": 12,
-       "odds": 5.6,
-       "buy_line_win": "9.2〜10.0倍"
+       "odds": 5.1,
+       "buy_line_win": "9.1〜9.9倍"
       }
      ]
     },
