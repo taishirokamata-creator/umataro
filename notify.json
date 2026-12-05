@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:55:53",
+ "generated_at": "2026-12-05T13:05:11",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -633,43 +633,9 @@
      "course": "ダート1800m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "12:40",
-     "picks": [
-      {
-       "umaban": 6,
-       "name": "ゲタリア",
-       "type": "複勝",
-       "odds": 1.6,
-       "ev": 1.118
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 6,
-       "name": "ゲタリア",
-       "ai_win": 37,
-       "odds": 2.3,
-       "buy_line_win": "3.0〜3.3倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 4,
-       "name": "アチーヴァー",
-       "ai_win": 19,
-       "odds": 3.8,
-       "buy_line_win": "5.9〜6.4倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 12,
-       "name": "レッドフレーザー",
-       "ai_win": 11,
-       "odds": 6.4,
-       "buy_line_win": "9.7〜10.6倍"
-      }
-     ]
+     "status": "decided",
+     "decided_at": "13:05",
+     "picks": []
     },
     {
      "race_id": "2026120506050107",
@@ -719,32 +685,32 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "12:30",
+     "odds_at": "13:00",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 15,
        "name": "アメテュストス",
-       "ai_win": 24,
-       "odds": 3.5,
-       "buy_line_win": "4.5〜4.9倍"
+       "ai_win": 33,
+       "odds": 2.7,
+       "buy_line_win": "3.3〜3.6倍"
       },
       {
        "mark": "○",
        "umaban": 17,
        "name": "フィンガーレイクス",
-       "ai_win": 13,
-       "odds": 7.2,
-       "buy_line_win": "8.2〜8.9倍"
+       "ai_win": 14,
+       "odds": 6.4,
+       "buy_line_win": "8.0〜8.7倍"
       },
       {
        "mark": "▲",
        "umaban": 2,
        "name": "ウインポセイドン",
-       "ai_win": 10,
-       "odds": 7.0,
-       "buy_line_win": "10.6〜11.6倍"
+       "ai_win": 9,
+       "odds": 8.0,
+       "buy_line_win": "12.9〜14.0倍"
       }
      ]
     },
@@ -836,32 +802,32 @@
      "rough": "堅い",
      "rough_past": "0/10",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "13:05",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 4,
        "name": "インテルラゴス",
-       "ai_win": 34,
-       "odds": 2.7,
-       "buy_line_win": "3.2〜3.5倍"
+       "ai_win": 36,
+       "odds": 2.5,
+       "buy_line_win": "3.0〜3.3倍"
       },
       {
        "mark": "○",
        "umaban": 8,
        "name": "トップレイアー",
-       "ai_win": 28,
-       "odds": 2.7,
-       "buy_line_win": "3.9〜4.3倍"
+       "ai_win": 27,
+       "odds": 3.0,
+       "buy_line_win": "4.1〜4.5倍"
       },
       {
        "mark": "▲",
        "umaban": 3,
        "name": "メイショウセイクウ",
-       "ai_win": 13,
-       "odds": 6.2,
-       "buy_line_win": "8.4〜9.1倍"
+       "ai_win": 11,
+       "odds": 7.0,
+       "buy_line_win": "9.8〜10.7倍"
       }
      ]
     },
