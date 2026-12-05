@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:10:43",
+ "generated_at": "2026-12-05T15:21:00",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1008,9 +1008,26 @@
      "course": "ダート1200m",
      "rough": "平均的",
      "rough_past": "2/5",
-     "status": "decided",
+     "status": "result",
      "decided_at": "14:50",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 6,
+       "name": "メイショウバルク"
+      },
+      {
+       "pos": 2,
+       "umaban": 8,
+       "name": "ハリーケーン"
+      },
+      {
+       "pos": 3,
+       "umaban": 9,
+       "name": "ユウトザレン"
+      }
+     ]
     },
     {
      "race_id": "2026120506050110",
@@ -1099,32 +1116,32 @@
      "rough": "平均的",
      "rough_past": "4/10",
      "status": "provisional",
-     "odds_at": "14:45",
+     "odds_at": "15:15",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 13,
        "name": "ホーエリート",
-       "ai_win": 21,
-       "odds": 3.5,
-       "buy_line_win": "5.2〜5.7倍"
+       "ai_win": 22,
+       "odds": 3.4,
+       "buy_line_win": "5.1〜5.5倍"
       },
       {
        "mark": "○",
        "umaban": 9,
        "name": "ローシャムパーク",
        "ai_win": 15,
-       "odds": 5.8,
-       "buy_line_win": "7.2〜7.8倍"
+       "odds": 5.9,
+       "buy_line_win": "7.2〜7.9倍"
       },
       {
        "mark": "▲",
        "umaban": 3,
        "name": "ミラージュナイト",
        "ai_win": 12,
-       "odds": 5.1,
-       "buy_line_win": "9.1〜9.9倍"
+       "odds": 5.2,
+       "buy_line_win": "9.1〜10.0倍"
       }
      ]
     },
@@ -1219,29 +1236,37 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
-     "picks": [],
+     "odds_at": "15:20",
+     "picks": [
+      {
+       "umaban": 10,
+       "name": "ジャガード",
+       "type": "複勝",
+       "odds": 9.6,
+       "ev": 1.124
+      }
+     ],
      "top": [
       {
        "mark": "◎",
        "umaban": 4,
        "name": "リヴァイ",
-       "ai_win": 28,
-       "odds": 3.1
+       "ai_win": 21,
+       "odds": 3.5
       },
       {
        "mark": "○",
        "umaban": 3,
        "name": "ラミアメンテ",
-       "ai_win": 18,
-       "odds": 3.7
+       "ai_win": 15,
+       "odds": 4.6
       },
       {
        "mark": "▲",
-       "umaban": 2,
-       "name": "マキシマムドライブ",
-       "ai_win": 9,
-       "odds": 10.4
+       "umaban": 7,
+       "name": "イゾラフェリーチェ",
+       "ai_win": 15,
+       "odds": 4.5
       }
      ]
     }
