@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:21:00",
+ "generated_at": "2026-12-05T15:25:04",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1067,43 +1067,9 @@
      "course": "芝1800m",
      "rough": "平均的",
      "rough_past": "3/10",
-     "status": "provisional",
-     "odds_at": "15:00",
-     "picks": [
-      {
-       "umaban": 6,
-       "name": "レガーロデルシエロ",
-       "type": "複勝",
-       "odds": 5.7,
-       "ev": 1.17
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 13,
-       "name": "ゾロアストロ",
-       "ai_win": 21,
-       "odds": 3.6,
-       "buy_line_win": "5.3〜5.8倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 1,
-       "name": "ホウオウビスケッツ",
-       "ai_win": 14,
-       "odds": 6.7,
-       "buy_line_win": "7.7〜8.4倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 15,
-       "name": "サトノシャイニング",
-       "ai_win": 11,
-       "odds": 5.6,
-       "buy_line_win": "9.7〜10.6倍"
-      }
-     ]
+     "status": "decided",
+     "decided_at": "15:25",
+     "picks": []
     },
     {
      "race_id": "2026120506050111",
