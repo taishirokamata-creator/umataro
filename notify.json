@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:26:59",
+ "generated_at": "2026-12-06T15:35:13",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1035,33 +1035,17 @@
      "course": "ダート1800m",
      "rough": "荒れやすい",
      "rough_past": "7/10",
-     "status": "provisional",
-     "odds_at": "15:10",
-     "picks": [],
-     "top": [
+     "status": "decided",
+     "decided_at": "15:35",
+     "picks": [
       {
-       "mark": "◎",
-       "umaban": 11,
-       "name": "ミッキーファイト",
-       "ai_win": 34,
-       "odds": 2.2,
-       "buy_line_win": "3.2〜3.5倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 13,
-       "name": "ダブルハートボンド",
-       "ai_win": 13,
-       "odds": 5.7,
-       "buy_line_win": "8.3〜9.1倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 5,
-       "name": "シルバーレシオ",
-       "ai_win": 11,
-       "odds": 7.2,
-       "buy_line_win": "10.4〜11.3倍"
+       "umaban": 8,
+       "name": "ペリエール",
+       "type": "複勝",
+       "odds": 6.3,
+       "ev": 1.199,
+       "stake": 900,
+       "finish": null
       }
      ]
     },
@@ -1076,32 +1060,32 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "15:01",
+     "odds_at": "15:31",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 0,
        "name": "サダメ",
-       "ai_win": 37,
+       "ai_win": 36,
        "odds": null,
-       "buy_line_win": "3.0〜3.3倍"
+       "buy_line_win": "3.1〜3.4倍"
       },
       {
        "mark": "○",
        "umaban": 2,
        "name": "マーゴットラヴミー",
-       "ai_win": 12,
-       "odds": 4.2,
-       "buy_line_win": "8.9〜9.7倍"
+       "ai_win": 16,
+       "odds": 3.9,
+       "buy_line_win": "7.1〜7.7倍"
       },
       {
        "mark": "▲",
        "umaban": 11,
        "name": "ネッタイヤライ",
        "ai_win": 9,
-       "odds": 6.9,
-       "buy_line_win": "12.5〜13.6倍"
+       "odds": 7.1,
+       "buy_line_win": "12.8〜14.0倍"
       }
      ]
     },
