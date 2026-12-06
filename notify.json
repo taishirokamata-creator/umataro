@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:45:23",
+ "generated_at": "2026-12-06T11:55:34",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -370,9 +370,26 @@
      "course": "芝1200m",
      "rough": "",
      "rough_past": "",
-     "status": "decided",
+     "status": "result",
      "decided_at": "11:25",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 2,
+       "name": "ベルジャンブ"
+      },
+      {
+       "pos": 2,
+       "umaban": 3,
+       "name": "メジェグレイス"
+      },
+      {
+       "pos": 3,
+       "umaban": 8,
+       "name": "スターオブザイヤー"
+      }
+     ]
     },
     {
      "race_id": "2026120609050205",
@@ -462,32 +479,32 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "11:20",
+     "odds_at": "11:50",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 2,
        "name": "テーオーマカロン",
-       "ai_win": 31,
+       "ai_win": 30,
        "odds": 2.6,
-       "buy_line_win": "3.6〜3.9倍"
+       "buy_line_win": "3.6〜4.0倍"
       },
       {
        "mark": "○",
        "umaban": 9,
        "name": "ワイドジーガー",
        "ai_win": 27,
-       "odds": 3.4,
-       "buy_line_win": "4.1〜4.4倍"
+       "odds": 3.7,
+       "buy_line_win": "4.1〜4.5倍"
       },
       {
        "mark": "▲",
        "umaban": 6,
        "name": "モンシャルム",
        "ai_win": 20,
-       "odds": 4.4,
-       "buy_line_win": "5.4〜5.9倍"
+       "odds": 4.3,
+       "buy_line_win": "5.5〜6.0倍"
       }
      ]
     },
@@ -579,32 +596,40 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
-     "picks": [],
+     "odds_at": "11:50",
+     "picks": [
+      {
+       "umaban": 12,
+       "name": "タイセイルビー",
+       "type": "単勝",
+       "odds": 17.7,
+       "ev": 1.171
+      }
+     ],
      "top": [
       {
        "mark": "◎",
-       "umaban": 5,
-       "name": "フィデリス",
-       "ai_win": 14,
-       "odds": 6.9,
-       "buy_line_win": "7.6〜8.3倍"
+       "umaban": 11,
+       "name": "メイショウナナユキ",
+       "ai_win": 18,
+       "odds": 3.7,
+       "buy_line_win": "6.2〜6.8倍"
       },
       {
        "mark": "○",
-       "umaban": 9,
-       "name": "ツァレヴナ",
+       "umaban": 5,
+       "name": "フィデリス",
        "ai_win": 14,
-       "odds": 5.2,
-       "buy_line_win": "7.6〜8.3倍"
+       "odds": 7.1,
+       "buy_line_win": "7.8〜8.5倍"
       },
       {
        "mark": "▲",
-       "umaban": 11,
-       "name": "メイショウナナユキ",
+       "umaban": 7,
+       "name": "ナムラティアラ",
        "ai_win": 14,
-       "odds": 4.4,
-       "buy_line_win": "8.1〜8.9倍"
+       "odds": 4.9,
+       "buy_line_win": "7.8〜8.5倍"
       }
      ]
     },
