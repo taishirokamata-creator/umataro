@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:30:14",
+ "generated_at": "2026-12-06T14:35:25",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -840,9 +840,26 @@
      "course": "芝1200m",
      "rough": "荒れやすい",
      "rough_past": "5/10",
-     "status": "decided",
+     "status": "result",
      "decided_at": "14:05",
-     "picks": []
+     "picks": [],
+     "result": [
+      {
+       "pos": 1,
+       "umaban": 7,
+       "name": "カーヌスティ"
+      },
+      {
+       "pos": 2,
+       "umaban": 9,
+       "name": "サトノワーグナー"
+      },
+      {
+       "pos": 3,
+       "umaban": 3,
+       "name": "クリエープキー"
+      }
+     ]
     },
     {
      "race_id": "2026120607040209",
@@ -923,21 +940,14 @@
      "rough": "判断材料が少ない",
      "rough_past": "0/1",
      "status": "provisional",
-     "odds_at": "14:01",
+     "odds_at": "14:31",
      "picks": [
       {
        "umaban": 1,
        "name": "オーシャントライブ",
        "type": "単勝",
-       "odds": 18.9,
-       "ev": 1.191
-      },
-      {
-       "umaban": 7,
-       "name": "フミサウンド",
-       "type": "単勝",
-       "odds": 18.7,
-       "ev": 1.103
+       "odds": 19.0,
+       "ev": 1.177
       }
      ],
      "top": [
@@ -945,25 +955,25 @@
        "mark": "◎",
        "umaban": 9,
        "name": "イージーライダー",
-       "ai_win": 25,
-       "odds": 3.3,
-       "buy_line_win": "4.4〜4.8倍"
+       "ai_win": 30,
+       "odds": 3.1,
+       "buy_line_win": "3.7〜4.0倍"
       },
       {
        "mark": "○",
        "umaban": 11,
        "name": "ストップザタイム",
-       "ai_win": 18,
-       "odds": 5.3,
-       "buy_line_win": "6.3〜6.8倍"
+       "ai_win": 17,
+       "odds": 4.9,
+       "buy_line_win": "6.3〜6.9倍"
       },
       {
        "mark": "▲",
        "umaban": 3,
        "name": "クールデイトナ",
-       "ai_win": 12,
-       "odds": 6.7,
-       "buy_line_win": "9.3〜10.2倍"
+       "ai_win": 10,
+       "odds": 7.5,
+       "buy_line_win": "10.5〜11.5倍"
       }
      ]
     },
