@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:05:43",
+ "generated_at": "2026-12-06T16:10:46",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -1126,43 +1126,9 @@
      "course": "ダート1800m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "15:45",
-     "picks": [
-      {
-       "umaban": 13,
-       "name": "ナリノシャーウッド",
-       "type": "複勝",
-       "odds": 5.3,
-       "ev": 1.127
-      }
-     ],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 11,
-       "name": "レボルシオン",
-       "ai_win": 17,
-       "odds": 4.3,
-       "buy_line_win": "6.5〜7.1倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 3,
-       "name": "モンスターラッシュ",
-       "ai_win": 16,
-       "odds": 3.9,
-       "buy_line_win": "6.8〜7.4倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 1,
-       "name": "ルシャルムール",
-       "ai_win": 14,
-       "odds": 4.6,
-       "buy_line_win": "8.0〜8.8倍"
-      }
-     ]
+     "status": "decided",
+     "decided_at": "16:10",
+     "picks": []
     },
     {
      "race_id": "2026120607040212",
