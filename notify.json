@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T15:00:08",
+ "generated_at": "2026-12-06T15:06:18",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -971,32 +971,9 @@
      "course": "ダート1200m",
      "rough": "堅い",
      "rough_past": "1/6",
-     "status": "provisional",
-     "odds_at": "14:41",
-     "picks": [],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 3,
-       "name": "メイショウホウレン",
-       "ai_win": 15,
-       "odds": 5.7
-      },
-      {
-       "mark": "○",
-       "umaban": 6,
-       "name": "ファムエレガンテ",
-       "ai_win": 15,
-       "odds": 5.3
-      },
-      {
-       "mark": "▲",
-       "umaban": 16,
-       "name": "マニバドラ",
-       "ai_win": 12,
-       "odds": 8.9
-      }
-     ]
+     "status": "decided",
+     "decided_at": "15:06",
+     "picks": []
     },
     {
      "race_id": "2026120606050211",
@@ -1094,32 +1071,32 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "15:01",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 0,
        "name": "サダメ",
-       "ai_win": 35,
+       "ai_win": 37,
        "odds": null,
-       "buy_line_win": "3.1〜3.4倍"
+       "buy_line_win": "3.0〜3.3倍"
       },
       {
        "mark": "○",
        "umaban": 2,
        "name": "マーゴットラヴミー",
-       "ai_win": 15,
-       "odds": 3.8,
-       "buy_line_win": "7.2〜7.8倍"
+       "ai_win": 12,
+       "odds": 4.2,
+       "buy_line_win": "8.9〜9.7倍"
       },
       {
        "mark": "▲",
        "umaban": 11,
        "name": "ネッタイヤライ",
-       "ai_win": 8,
-       "odds": 7.5,
-       "buy_line_win": "13.0〜14.2倍"
+       "ai_win": 9,
+       "odds": 6.9,
+       "buy_line_win": "12.5〜13.6倍"
       }
      ]
     },
