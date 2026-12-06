@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:15:40",
+ "generated_at": "2026-12-06T11:25:52",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -319,32 +319,9 @@
      "course": "芝1200m",
      "rough": "",
      "rough_past": "",
-     "status": "provisional",
-     "odds_at": "11:00",
-     "picks": [],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 13,
-       "name": "カツダルマ",
-       "ai_win": 21,
-       "odds": 3.2
-      },
-      {
-       "mark": "○",
-       "umaban": 17,
-       "name": "フォルトゥナロッサ",
-       "ai_win": 18,
-       "odds": 6.2
-      },
-      {
-       "mark": "▲",
-       "umaban": 18,
-       "name": "コルベータ",
-       "ai_win": 11,
-       "odds": 6.3
-      }
-     ]
+     "status": "decided",
+     "decided_at": "11:25",
+     "picks": []
     },
     {
      "race_id": "2026120609050205",
@@ -434,24 +411,24 @@
      "rough": "",
      "rough_past": "",
      "status": "provisional",
-     "odds_at": "09:00",
+     "odds_at": "11:20",
      "picks": [],
      "top": [
       {
        "mark": "◎",
        "umaban": 2,
        "name": "テーオーマカロン",
-       "ai_win": 29,
-       "odds": 2.7,
-       "buy_line_win": "3.8〜4.1倍"
+       "ai_win": 31,
+       "odds": 2.6,
+       "buy_line_win": "3.6〜3.9倍"
       },
       {
        "mark": "○",
        "umaban": 9,
        "name": "ワイドジーガー",
-       "ai_win": 26,
-       "odds": 3.7,
-       "buy_line_win": "4.2〜4.6倍"
+       "ai_win": 27,
+       "odds": 3.4,
+       "buy_line_win": "4.1〜4.4倍"
       },
       {
        "mark": "▲",
@@ -459,7 +436,7 @@
        "name": "モンシャルム",
        "ai_win": 20,
        "odds": 4.4,
-       "buy_line_win": "5.6〜6.1倍"
+       "buy_line_win": "5.4〜5.9倍"
       }
      ]
     },
