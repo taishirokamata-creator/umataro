@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:05:32",
+ "generated_at": "2026-12-06T14:15:53",
  "site": "https://taishirokamata-creator.github.io/umataro/",
  "rule": "単勝は1400m以上、単勝・複勝とも期待値1.1〜1.2・単勝20倍以下・複勝13倍以下",
  "days": [
@@ -820,35 +820,9 @@
      "course": "芝2200m",
      "rough": "平均的",
      "rough_past": "3/10",
-     "status": "provisional",
-     "odds_at": "13:50",
-     "picks": [],
-     "top": [
-      {
-       "mark": "◎",
-       "umaban": 6,
-       "name": "ゴールドアクセス",
-       "ai_win": 32,
-       "odds": 2.7,
-       "buy_line_win": "3.5〜3.8倍"
-      },
-      {
-       "mark": "○",
-       "umaban": 8,
-       "name": "エイシンイグニース",
-       "ai_win": 17,
-       "odds": 4.4,
-       "buy_line_win": "6.4〜7.0倍"
-      },
-      {
-       "mark": "▲",
-       "umaban": 18,
-       "name": "ボンドマティーニ",
-       "ai_win": 9,
-       "odds": 9.2,
-       "buy_line_win": "12.0〜13.1倍"
-      }
-     ]
+     "status": "decided",
+     "decided_at": "14:15",
+     "picks": []
     },
     {
      "race_id": "2026120609050210",
@@ -901,7 +875,7 @@
      "rough": "荒れやすい",
      "rough_past": "5/10",
      "status": "provisional",
-     "odds_at": "13:45",
+     "odds_at": "14:15",
      "picks": [],
      "top": [
       {
@@ -917,8 +891,8 @@
        "umaban": 3,
        "name": "リフレックス",
        "ai_win": 10,
-       "odds": 6.4,
-       "buy_line_win": "10.8〜11.8倍"
+       "odds": 6.1,
+       "buy_line_win": "10.9〜11.9倍"
       },
       {
        "mark": "▲",
@@ -926,7 +900,7 @@
        "name": "リアライズグリント",
        "ai_win": 7,
        "odds": 7.8,
-       "buy_line_win": "15.5〜16.9倍"
+       "buy_line_win": "15.6〜17.0倍"
       }
      ]
     },
@@ -996,44 +970,29 @@
      "rough": "堅い",
      "rough_past": "1/6",
      "status": "provisional",
-     "odds_at": "09:00",
-     "picks": [
-      {
-       "umaban": 3,
-       "name": "メイショウホウレン",
-       "type": "複勝",
-       "odds": 2.9,
-       "ev": 1.13
-      },
-      {
-       "umaban": 16,
-       "name": "マニバドラ",
-       "type": "複勝",
-       "odds": 2.7,
-       "ev": 1.15
-      }
-     ],
+     "odds_at": "14:11",
+     "picks": [],
      "top": [
       {
        "mark": "◎",
-       "umaban": 16,
-       "name": "マニバドラ",
-       "ai_win": 17,
-       "odds": 7.5
-      },
-      {
-       "mark": "○",
        "umaban": 3,
        "name": "メイショウホウレン",
        "ai_win": 15,
-       "odds": 6.7
+       "odds": 5.6
+      },
+      {
+       "mark": "○",
+       "umaban": 6,
+       "name": "ファムエレガンテ",
+       "ai_win": 13,
+       "odds": 5.4
       },
       {
        "mark": "▲",
-       "umaban": 6,
-       "name": "ファムエレガンテ",
-       "ai_win": 12,
-       "odds": 5.8
+       "umaban": 16,
+       "name": "マニバドラ",
+       "ai_win": 11,
+       "odds": 9.4
       }
      ]
     },
